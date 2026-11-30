@@ -1,8 +1,8 @@
 {
  "name": "awesome-game-skill",
- "updated": "2026-10-27",
- "count": 124,
- "skill_count": 286,
+ "updated": "2026-11-30",
+ "count": 125,
+ "skill_count": 292,
  "items": [
   {
    "name": "awesome-gamedev-agent-skills",
@@ -2718,6 +2718,57 @@
    "agents": "Claude Code",
    "last_push": "2026-10-18",
    "type": "repo"
+  },
+  {
+   "name": "starveil-comic-skill",
+   "url": "https://github.com/gdfsdjj145/starveil-comic-skill",
+   "repo": "gdfsdjj145/starveil-comic-skill",
+   "category": "Art Assets & Characters",
+   "category_zh": "美术资产与角色",
+   "description": "6 套开源 MIT 漫画与独立游戏过场 Agent Skill（5 套离线免登录）：把 Godot/Unity/Ink 对话树与角色三视图转成 Steam 剧情过场漫画、Boss 登场卡、Git 更新 4 格条漫，含 0..1 拉框修气泡与 6 语翻译协议",
+   "stars": 0,
+   "license": "MIT",
+   "agents": "SKILL.md 通用（Claude Code/Codex/Cursor/Antigravity/Gemini CLI）",
+   "last_push": "2026-11-30",
+   "type": "bundle",
+   "skills": [
+    {
+     "name": "game-cutscene-comic",
+     "url": "https://github.com/gdfsdjj145/starveil-comic-skill/tree/main/skills/game-cutscene-comic",
+     "category": "Art Assets & Characters",
+     "description_en": "Turn indie game lore, boss introductions, branching dialogue trees (Godot/Unity/Ink/Yarn/JSON), and character turnaround sheets into consistent cutscene comics."
+    },
+    {
+     "name": "comic-script-to-panels",
+     "url": "https://github.com/gdfsdjj145/starveil-comic-skill/tree/main/skills/comic-script-to-panels",
+     "category": "Art Assets & Characters",
+     "description_en": "Adapt stories, scripts, and Fountain (.fountain) files into 3-4 panel comic pages with 3-Layer Consistency Split and concise mobile balloon budgets."
+    },
+    {
+     "name": "dev-changelog-comic",
+     "url": "https://github.com/gdfsdjj145/starveil-comic-skill/tree/main/skills/dev-changelog-comic",
+     "category": "Art Assets & Characters",
+     "description_en": "Turn git commits, PRs, and devlogs into 4-panel Build-in-Public comic strips using a technical-to-visual metaphor dictionary."
+    },
+    {
+     "name": "manga-bubble-qa-repair",
+     "url": "https://github.com/gdfsdjj145/starveil-comic-skill/tree/main/skills/manga-bubble-qa-repair",
+     "category": "Art Assets & Characters",
+     "description_en": "7-point visual QA audit and 3-Zone 0..1 bounding-box repair protocol (+2.5% halo buffer) for fixing comic speech bubbles without rerolling whole pages."
+    },
+    {
+     "name": "manga-art-preserving-translate",
+     "url": "https://github.com/gdfsdjj145/starveil-comic-skill/tree/main/skills/manga-art-preserving-translate",
+     "category": "Art Assets & Characters",
+     "description_en": "Localize comics across 6 languages with space expansion budgets, glossary locking, and SFX separation."
+    },
+    {
+     "name": "starveil-comic-studio",
+     "url": "https://github.com/gdfsdjj145/starveil-comic-skill/tree/main/skills/starveil-comic-studio",
+     "category": "Art Assets & Characters",
+     "description_en": "Zero-MCP CLI and Live Studio 2.0 workflow for 0-credit photo OC locking, multi-page comic rendering, box editing, and 6-language translation."
+    }
+   ]
   }
  ]
 }

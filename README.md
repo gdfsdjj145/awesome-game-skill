@@ -306,6 +306,7 @@ gameskill.dev 现在把收录按做游戏的顺序分进 7 个模块，每个模
 | [claude-blender-lowpoly-humanoid](https://github.com/HUNGPHAM789/claude-blender-lowpoly-humanoid) | Claude + Blender 的 15 个 skill：用代码搭建、绑定、换装、做动画并检查低模人形角色和场景，带量化检查，不用付费资产或 API | 0 | MIT |
 | [spine-cli](https://github.com/sathyarajshetigar/spine-cli) | 命令行构建、预览和导出 Spine 2D 骨骼动画，附 Claude Code、Codex、Cursor 可用的 agent skill（CLI-Anything 结构） | 1 | 未声明 |
 | [game-ui-concept-to-figma](https://github.com/TheElderFrog/game-ui-concept-to-figma) | 游戏 UI 概念图转可编辑 Figma：透明素材切图、Figma 重建和细化的可复用 skill | 0 | 未声明 |
+| [starveil-comic-skill（game-cutscene-comic）](https://github.com/gdfsdjj145/starveil-comic-skill) | 6 套开源 MIT 漫画 Agent Skill（5 套离线免登录）：支持把 Godot/Unity/Ink 对话树与角色三视图转成 Steam 剧情过场漫画、Boss 登场卡与玩法图解条漫，含 0..1 拉框修气泡与 6 语漫画翻译规范（`npx skills add gdfsdjj145/starveil-comic-skill`） | 0 | MIT |
 
 ## 美术风格与像素 / Art Styles & Pixel Art
 
@@ -336,6 +337,7 @@ gameskill.dev 现在把收录按做游戏的顺序分进 7 个模块，每个模
 ## 友情链接 / Friends
 
 - 🎮 [**gameskill.dev**](https://gameskill.dev) — 我们的游戏 Skill 项目 / our game skill project（[价格方案：$6.9/月 · $49/年 · $79 买断](https://gameskill.dev/pricing)）
+- 🎨 [**StarVeil Comic Skills (starveilai.com/labs)**](https://starveilai.com/labs) — 6 套开源 MIT 漫画与游戏过场 Agent Skill（`npx skills add gdfsdjj145/starveil-comic-skill`）+ 免登录交互实验台
 - 📺 [**抖音 @Kajian AI（90872158385）**](https://www.douyin.com/user/MS4wLjABAAAAvprPDEFPwS6EBWGZK2BcXw5i7Fid9PfNvxNFTeIFDtp4vRr7pAAUb6XUoz0nWCiO) — 游戏机制拆解与 AI 实验台更新账号
 - 🕹️ [awesome-kimi-k3-game](https://github.com/gdfsdjj145/awesome-kimi-k3-game) — Kimi K3 做游戏的可玩效果与提示词（[在线画廊](https://gdfsdjj145.github.io/awesome-kimi-k3-game/)）
 
