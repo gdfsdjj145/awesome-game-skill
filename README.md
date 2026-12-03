@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <img src="https://img.shields.io/badge/entries-124-blue" alt="entries">
+  <img src="https://img.shields.io/badge/entries-126-blue" alt="entries">
   <a href="https://github.com/gdfsdjj145/awesome-game-skill/stargazers"><img src="https://img.shields.io/github/stars/gdfsdjj145/awesome-game-skill?style=flat&color=ffd23f" alt="stars"></a>
   <a href="https://gameskill.dev"><img src="https://img.shields.io/badge/友情链接-gameskill.dev-ff6a00" alt="gameskill.dev"></a>
   <a href="https://gameskill.dev/labs"><img src="https://img.shields.io/badge/Live%20Labs-15%20Playable-4ade80" alt="15 Live Labs"></a>
@@ -20,7 +20,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg" alt="License: CC0-1.0"></a>
 </p>
 
-- 🎮 **124 个条目 + 15 个可玩实验台 `SKILL.md`**：能让 Claude Code、Codex、Cursor、Kimi 等 AI 编程 Agent 更会做游戏的 Skill（SKILL.md）、MCP 服务器和配套工具。
+- 🎮 **126 个条目 + 15 个可玩实验台 `SKILL.md`**：能让 Claude Code、Codex、Cursor、Kimi 等 AI 编程 Agent 更会做游戏的 Skill（SKILL.md）、MCP 服务器和配套工具。
 - 🕹️ **全引擎覆盖**：Unity / Unreal / Godot / Bevy / Roblox 等引擎，以及美术资产、像素风格、音效、测试与逆向。
 - ✅ **链接都查过**：所有链接都经过可访问性检查，星数和许可证来自 GitHub API（2026-10-27 更新）。
 - 🤖 **机器可读**：同一个仓库里的多个 skill 合并为一行，[`data/skills.json`](data/skills.json) 里保留了全部条目的明细。
@@ -46,7 +46,7 @@
 - [Godot / Godot](#godot--godot)（6）
 - [Roblox / Roblox](#roblox--roblox)（5）
 - [其他引擎与 Web / Other Engines & Web](#其他引擎与-web--other-engines--web)（13）
-- [美术资产与角色 / Art Assets & Characters](#美术资产与角色--art-assets--characters)（46）
+- [美术资产与角色 / Art Assets & Characters](#美术资产与角色--art-assets--characters)（48）
 - [美术风格与像素 / Art Styles & Pixel Art](#美术风格与像素--art-styles--pixel-art)（5）
 - [音效 / Audio](#音效--audio)（2）
 - [测试、逆向与发布 / Testing, RE & Release](#测试逆向与发布--testing-re--release)（4）
@@ -307,6 +307,7 @@ gameskill.dev 现在把收录按做游戏的顺序分进 7 个模块，每个模
 | [spine-cli](https://github.com/sathyarajshetigar/spine-cli) | 命令行构建、预览和导出 Spine 2D 骨骼动画，附 Claude Code、Codex、Cursor 可用的 agent skill（CLI-Anything 结构） | 1 | 未声明 |
 | [game-ui-concept-to-figma](https://github.com/TheElderFrog/game-ui-concept-to-figma) | 游戏 UI 概念图转可编辑 Figma：透明素材切图、Figma 重建和细化的可复用 skill | 0 | 未声明 |
 | [starveil-comic-skill（game-cutscene-comic）](https://github.com/gdfsdjj145/starveil-comic-skill) | 6 套开源 MIT 漫画 Agent Skill（5 套离线免登录）：支持把 Godot/Unity/Ink 对话树与角色三视图转成 Steam 剧情过场漫画、Boss 登场卡与玩法图解条漫，含 0..1 拉框修气泡与 6 语漫画翻译规范（`npx skills add gdfsdjj145/starveil-comic-skill`） | 0 | MIT |
+| [character-turnaround-skill](https://github.com/gdfsdjj145/character-turnaround-skill) | 3 套开源 MIT 角色三视图与 AI 视频角色锁脸 Agent Skill（2 套纯离线：正交三视图提示词与多视图模型槽位锁定）+ Streamable HTTP MCP（`https://turnaroundsheet.com/api/mcp`），内置 112 套 19 图一致角色包（8 套免 Key 免费，含 3D/Sprite/漫画/视频 10 种预设，`npx skills add gdfsdjj145/character-turnaround-skill`） | 0 | MIT |
 
 ## 美术风格与像素 / Art Styles & Pixel Art
 
@@ -338,6 +339,7 @@ gameskill.dev 现在把收录按做游戏的顺序分进 7 个模块，每个模
 
 - 🎮 [**gameskill.dev**](https://gameskill.dev) — 我们的游戏 Skill 项目 / our game skill project（[价格方案：$6.9/月 · $49/年 · $79 买断](https://gameskill.dev/pricing)）
 - 🎨 [**StarVeil Comic Skills (starveilai.com/labs)**](https://starveilai.com/labs) — 6 套开源 MIT 漫画与游戏过场 Agent Skill（`npx skills add gdfsdjj145/starveil-comic-skill`）+ 免登录交互实验台
+- 🧍 [**Character Turnaround (turnaroundsheet.com/mcp)**](https://turnaroundsheet.com/mcp) — 112 套 19 图一致角色三视图库 + 3 套开源 MIT 角色/视频锁脸 Skill（`npx skills add gdfsdjj145/character-turnaround-skill`）与远程 Streamable HTTP MCP
 - 📺 [**抖音 @Kajian AI（90872158385）**](https://www.douyin.com/user/MS4wLjABAAAAvprPDEFPwS6EBWGZK2BcXw5i7Fid9PfNvxNFTeIFDtp4vRr7pAAUb6XUoz0nWCiO) — 游戏机制拆解与 AI 实验台更新账号
 - 🕹️ [awesome-kimi-k3-game](https://github.com/gdfsdjj145/awesome-kimi-k3-game) — Kimi K3 做游戏的可玩效果与提示词（[在线画廊](https://gdfsdjj145.github.io/awesome-kimi-k3-game/)）
 
