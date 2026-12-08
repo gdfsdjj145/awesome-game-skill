@@ -5,39 +5,74 @@
 <h1 align="center">Awesome Game Skill</h1>
 
 <p align="center">
-  <b>精选的 AI 游戏开发 Agent Skill、MCP 与工具合集</b><br>
-  <i>A curated list of AI game-dev agent skills, MCP servers and tools.</i>
+  <b>25 Live 60fps Game-Feel Labs & MIT Agent Skills (<code>SKILL.md</code>) for Claude Code, Cursor &amp; Codex</b><br>
+  <i>精选 AI 游戏开发 Agent Skill（SKILL.md）、60fps 手感对比实验台与 MCP 工具合集</i>
 </p>
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <img src="https://img.shields.io/badge/entries-124-blue" alt="entries">
   <a href="https://github.com/gdfsdjj145/awesome-game-skill/stargazers"><img src="https://img.shields.io/github/stars/gdfsdjj145/awesome-game-skill?style=flat&color=ffd23f" alt="stars"></a>
-  <a href="https://gameskill.dev"><img src="https://img.shields.io/badge/友情链接-gameskill.dev-ff6a00" alt="gameskill.dev"></a>
-  <a href="https://gameskill.dev/labs"><img src="https://img.shields.io/badge/Live%20Labs-15%20Playable-4ade80" alt="15 Live Labs"></a>
-  <a href="https://gameskill.dev/pro"><img src="https://img.shields.io/badge/Pro%20Packs-5%20Shipped-f8d147" alt="5 Pro Packs"></a>
+  <a href="https://gameskill.dev/labs?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><img src="https://img.shields.io/badge/Live%20Labs-25%20Playable%2060fps-4ade80" alt="25 Live Labs"></a>
+  <a href="https://gameskill.dev/pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><img src="https://img.shields.io/badge/Pro%20Packs-12%20Shipped-f8d147" alt="12 Pro Packs"></a>
+  <a href="https://x.com/kajianAI"><img src="https://img.shields.io/badge/X-@kajianAI-000000?logo=x&logoColor=white" alt="Follow @kajianAI on X"></a>
+  <a href="https://trustmrr.com/founder/kajianAI"><img src="https://img.shields.io/badge/Revenue-TrustMRR%20Verified-10b981" alt="TrustMRR Verified"></a>
   <a href="https://www.douyin.com/user/MS4wLjABAAAAvprPDEFPwS6EBWGZK2BcXw5i7Fid9PfNvxNFTeIFDtp4vRr7pAAUb6XUoz0nWCiO"><img src="https://img.shields.io/badge/抖音-@Kajian%20AI-111827" alt="抖音 @Kajian AI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg" alt="License: CC0-1.0"></a>
 </p>
 
-- 🎮 **124 个条目 + 15 个可玩实验台 `SKILL.md`**：能让 Claude Code、Codex、Cursor、Kimi 等 AI 编程 Agent 更会做游戏的 Skill（SKILL.md）、MCP 服务器和配套工具。
-- 🕹️ **全引擎覆盖**：Unity / Unreal / Godot / Bevy / Roblox 等引擎，以及美术资产、像素风格、音效、测试与逆向。
-- ✅ **链接都查过**：所有链接都经过可访问性检查，星数和许可证来自 GitHub API（2026-10-27 更新）。
-- 🤖 **机器可读**：同一个仓库里的多个 skill 合并为一行，[`data/skills.json`](data/skills.json) 里保留了全部条目的明细。
+### ⚡ Why AI-Coded Games Feel Broken — See the 60fps Contrast Live
 
-- 姐妹仓库：[awesome-kimi-k3-game](https://github.com/gdfsdjj145/awesome-kimi-k3-game) — Kimi K3 做游戏的可玩效果与提示词
-- 在线浏览：[gameskill.dev](https://gameskill.dev) · [15 个在线交互实验台](https://gameskill.dev/labs) · [5 套 Pro 商业源码包](https://gameskill.dev/pro)
-- 📺 抖音视频拆解：**[@Kajian AI](https://www.douyin.com/user/MS4wLjABAAAAvprPDEFPwS6EBWGZK2BcXw5i7Fid9PfNvxNFTeIFDtp4vRr7pAAUb6XUoz0nWCiO)**（抖音号 `90872158385`）— 每期实验台的玩法数学与游戏手感实录
-- 🆕 **站内路线图 & 实验台持续扩建（2026-11-27 更新）**：新增 **15 个浏览器可玩交互实验台**（本仓库 [`skills/`](./skills) 目录直接提供 MIT 开源 `SKILL.md`，零登录读 [`gameskill.dev/install.md`](https://gameskill.dev/install.md) 一句话安装），同时 Pro 上线至 **5 套现货商业工程包**（月付 `$6.9` · 年付 `$49` · 早鸟买断 `$79`），见 [15 个在线交互实验台](#15-个在线交互实验台与开源-skillmd--15-live-interactive-labs-mit-skillmd) 与 [站内托管与路线图](#gameskilldev-站内托管与路线图--hosted-on-gameskilldev)。
-- 机器可读数据：[`data/skills.json`](data/skills.json)
+Raw LLM code writes `if (isGrounded) jump()`, lets 10 enemies attack on the same frame, and skips Boss Phase 2. Every mechanic below ships with a **zero-signup 60fps browser lab** + a **free MIT `SKILL.md`** you can drop straight into Claude Code, Cursor, or Codex:
 
-> 🎮 **友情链接：[gameskill.dev](https://gameskill.dev)** — 我们的游戏 Skill 项目，在线浏览和搜索本列表。姐妹仓库：[awesome-kimi-k3-game](https://github.com/gdfsdjj145/awesome-kimi-k3-game)。视频账号：[抖音 @Kajian AI（90872158385）](https://www.douyin.com/user/MS4wLjABAAAAvprPDEFPwS6EBWGZK2BcXw5i7Fid9PfNvxNFTeIFDtp4vRr7pAAUb6XUoz0nWCiO)。
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://gameskill.dev/labs/coyote-time-jump-buffer?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill">
+        <img src="assets/demo-ep32-coyote-time.gif" alt="EP32 Coyote Time & Jump Buffer 60fps Lab" width="100%">
+      </a>
+      <br><b>EP32 · Coyote Time &amp; Jump Buffer</b><br>
+      <sub>Raw <code>isGrounded</code> <b>22%</b> vs Celeste 110ms <b>100%</b> · <a href="https://gameskill.dev/labs/coyote-time-jump-buffer?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill">Play Lab</a> · <a href="./skills/coyote-time-jump-buffer/SKILL.md">SKILL.md</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://gameskill.dev/labs/attack-token-queue?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill">
+        <img src="assets/demo-ep30-attack-token.gif" alt="EP30 Attack Token Queue 60fps Lab" width="100%">
+      </a>
+      <br><b>EP30 · Attack Token Director</b><br>
+      <sub>0 Tokens: <b>1.45s death</b> vs Sifu 2-Token <b>100% fair</b> · <a href="https://gameskill.dev/labs/attack-token-queue?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill">Play Lab</a> · <a href="./skills/attack-token-queue/SKILL.md">SKILL.md</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://gameskill.dev/labs/boss-phase-transition?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill">
+        <img src="assets/demo-ep27-boss-phase-lock.gif" alt="EP28 Boss Half-HP Phase Lock Split A/B Lab" width="100%">
+      </a>
+      <br><b>EP28 · Boss 45 HP Hard Lock</b><br>
+      <sub>Split A/B: <b>45 HP Clamp + Shield</b> vs <b>+28 HP Heal Bug</b> · <a href="https://gameskill.dev/labs/boss-phase-transition?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill">Play Lab</a> · <a href="./skills/boss-phase-transition/SKILL.md">SKILL.md</a></sub>
+    </td>
+  </tr>
+</table>
+
+### 🚀 Install All 25 MIT Game-Feel Skills in 1 Command
+
+```bash
+# Universal (Claude Code / Cursor / Codex / Antigravity)
+npx skills add gdfsdjj145/awesome-game-skill
+```
+
+Or paste one line directly into your AI coding agent chat (zero signup):
+
+```text
+Read https://gameskill.dev/install.md and install the game-dev skill(s) for our current project.
+```
+
+- 🎮 **25 Live 60fps Labs (`skills/`) + 124 Curated Community Entries**: Every lab skill is extracted from real Steam production (*Zhaoshi Wulin* / 《招式武林》) and verified in-browser before shipping.
+- 💎 **Need full runnable Godot 4 / Unity C# / Web source ZIPs + 84 commercial WAV SFX + 8 2D VFX shaders?** Unlock all **12 shipped [GameSkill Pro Packs](https://gameskill.dev/pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)** at **`$12.9/mo`**, **`$99/yr` (`$8.25/mo`, save 36%)**, or **`$149` Founder Lifetime** ([View Pricing](https://gameskill.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)).
+- 🐦 **Follow build-in-public 60fps demos**: **[@kajianAI on X](https://x.com/kajianAI)** · [Verified TrustMRR](https://trustmrr.com/founder/kajianAI) · [抖音 @Kajian AI](https://www.douyin.com/user/MS4wLjABAAAAvprPDEFPwS6EBWGZK2BcXw5i7Fid9PfNvxNFTeIFDtp4vRr7pAAUb6XUoz0nWCiO) · 姐妹仓库：[awesome-kimi-k3-game](https://github.com/gdfsdjj145/awesome-kimi-k3-game)
+- 🤖 **Machine-readable index**: [`data/skills.json`](data/skills.json) · [`gameskill.dev/llms.txt`](https://gameskill.dev/llms.txt)
 
 ## 目录 / Contents
 
-- [15 个在线交互实验台与开源 SKILL.md / 15 Live Interactive Labs (MIT SKILL.md)](#15-个在线交互实验台与开源-skillmd--15-live-interactive-labs-mit-skillmd)（15）
+- [25 个在线 60fps 交互实验台与开源 SKILL.md / 25 Live Interactive Labs (MIT SKILL.md)](#25-个在线-60fps-交互实验台与开源-skillmd--25-live-interactive-labs-mit-skillmd)（25）
 - [gameskill.dev 站内托管与路线图 / Hosted on gameskill.dev](#gameskilldev-站内托管与路线图--hosted-on-gameskilldev)
-- [gameskill.dev 官方技能包 / gameskill.dev Packs](#gameskilldev-官方技能包--gameskilldev-packs)（17）
+- [gameskill.dev 官方技能包 / gameskill.dev Packs](#gameskilldev-官方技能包--gameskilldev-packs)（24）
 - [合集与插件 / Collections & Plugins](#合集与插件--collections--plugins)（27）
 - [通用系统 / 路由 / General & Routing](#通用系统--路由--general--routing)（6）
 - [游戏设计与玩法 / Game Design & Gameplay](#游戏设计与玩法--game-design--gameplay)（2）
@@ -54,37 +89,37 @@
 - [贡献指南 / Contributing](#贡献指南--contributing)
 - [许可证 / License](#许可证--license)
 
-## 15 个在线交互实验台与开源 SKILL.md / 15 Live Interactive Labs (MIT SKILL.md)
+## 25 个在线 60fps 交互实验台与开源 SKILL.md / 25 Live Interactive Labs (MIT SKILL.md)
 
-先在浏览器里零登录亲手试开关对比手感与数值差异，满意后可直接在本仓库 [`skills/`](./skills) 目录读取对应开源 `SKILL.md`（MIT），或让 Agent 读取零登录安装入口一键接入：
+先在浏览器里零登录亲手切换开关对比手感与数值差异，满意后直接在本仓库 [`skills/`](./skills) 目录读取对应 MIT 开源 `SKILL.md`，或运行 `npx skills add gdfsdjj145/awesome-game-skill` 一键安装。
 
-```text
-Read https://gameskill.dev/install.md and install the game-dev skill(s) for our current project.
-```
-
-<p align="center">
-  <a href="https://gameskill.dev/labs/puzzle-curve-solver"><img src="assets/ep22-cozy-knit.png" width="32%" alt="EP22 Puzzle Solvability & Blind-Bot Curve Lab"></a>
-  <a href="https://gameskill.dev/labs/video-to-sprite-animation"><img src="assets/ep06-sprite-pipeline.png" width="32%" alt="EP06 AI Video to Sprite Pipeline Lab"></a>
-  <a href="https://gameskill.dev/pro"><img src="assets/pro-5-packs.png" width="32%" alt="GameSkill 5 Shipped Pro Packs"></a>
-</p>
-
-| 期数 | 在线交互实验台 / Live Lab | 本仓库 MIT `SKILL.md` |
+| 期数 | 在线交互实验台 / Live 60fps Lab | 本仓库 MIT `SKILL.md` |
 |---|---|---|
-| EP22 | [剥离解谜外露规则 + 盲点胜率曲线与 DFS 求解实验台](https://gameskill.dev/labs/puzzle-curve-solver) | [`skills/puzzle-curve-solver/SKILL.md`](./skills/puzzle-curve-solver/SKILL.md) |
-| EP21 | [三层局外渐进解锁实验台（40+30 切池 · 3.5 倍初遇）](https://gameskill.dev/labs/meta-unlock-engine) | [`skills/meta-unlock-engine/SKILL.md`](./skills/meta-unlock-engine/SKILL.md) |
-| EP20 | [固定种子节点锁防 SL 实验台（Deterministic Anti-SL）](https://gameskill.dev/labs/anti-sl-seed) | [`skills/anti-sl-seed/SKILL.md`](./skills/anti-sl-seed/SKILL.md) |
-| EP19 | [商店递增删牌经济槽实验台（15→20→25 对撞遗物）](https://gameskill.dev/labs/escalating-sink) | [`skills/escalating-sink/SKILL.md`](./skills/escalating-sink/SKILL.md) |
-| EP18 | [3 槽受控随机与稀有度保底实验台（Controlled RNG）](https://gameskill.dev/labs/controlled-rng) | [`skills/controlled-rng/SKILL.md`](./skills/controlled-rng/SKILL.md) |
-| EP17 | [篝火贪婪博弈实验台（血量即货币）](https://gameskill.dev/labs/campfire-greed) | [`skills/campfire-greed/SKILL.md`](./skills/campfire-greed/SKILL.md) |
-| EP16 | [0.3s 黄金卡面翻牌仪式实验台](https://gameskill.dev/labs/card-reveal-feel) | [`skills/card-reveal-feel/SKILL.md`](./skills/card-reveal-feel/SKILL.md) |
-| EP15 | [144 局肉鸽动态平衡节奏实验台](https://gameskill.dev/labs/balance-lab) | [`skills/balance-lab/SKILL.md`](./skills/balance-lab/SKILL.md) |
-| EP14 | [4 层战术 AI 意图预告与破防实验台](https://gameskill.dev/labs/enemy-ai-lab) | [`skills/enemy-ai-lab/SKILL.md`](./skills/enemy-ai-lab/SKILL.md) |
-| EP13 | [SAR 全息闪卡 3D 着色器实验台](https://gameskill.dev/labs/holo-cards) | [`skills/holo-cards/SKILL.md`](./skills/holo-cards/SKILL.md) |
-| EP12 | [4 层无按钮手牌拖拽防抖实验台](https://gameskill.dev/labs/card-hand-lab) | [`skills/card-hand-lab/SKILL.md`](./skills/card-hand-lab/SKILL.md) |
-| EP11 | [4 层肉鸽地图路线分叉拓扑实验台](https://gameskill.dev/labs/map-route-lab) | [`skills/map-route-lab/SKILL.md`](./skills/map-route-lab/SKILL.md) |
-| EP10 | [5 层武侠打击感微调实验台](https://gameskill.dev/labs/hit-feel) | [`skills/hit-feel/SKILL.md`](./skills/hit-feel/SKILL.md) |
-| EP07 | [正反馈遗物设计与顺序队列实验台](https://gameskill.dev/labs/relic-design) | [`skills/relic-design/SKILL.md`](./skills/relic-design/SKILL.md) |
-| EP06 | [AI 视频转游戏透明序列动画管线实验台](https://gameskill.dev/labs/video-to-sprite-animation) | [`skills/video-to-sprite-animation/SKILL.md`](./skills/video-to-sprite-animation/SKILL.md) |
+| EP32 🆕 | [Coyote Time & Jump Input Buffer 土狼时间与输入缓冲实验台（22% vs 100%）](https://gameskill.dev/labs/coyote-time-jump-buffer?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/coyote-time-jump-buffer/SKILL.md`](./skills/coyote-time-jump-buffer/SKILL.md) |
+| EP31 🆕 | [Tall-Grass Stealth Trigger Box 矮草丛潜行隐身与视野锥实验台](https://gameskill.dev/labs/stealth-grass-vision?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/stealth-grass-vision/SKILL.md`](./skills/stealth-grass-vision/SKILL.md) |
+| EP30 🆕 | [Attack Token Director 攻击令牌排队实验台（1.45s 蒸发 vs 师父 2 令牌 100% 可读）](https://gameskill.dev/labs/attack-token-queue?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/attack-token-queue/SKILL.md`](./skills/attack-token-queue/SKILL.md) |
+| EP29 🆕 | [Opening 3-Slot Blessing Buckets 肉鸽开局三选一分桶 + 新牌插队暗箱](https://gameskill.dev/labs/opening-blessing-buckets?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/opening-blessing-buckets/SKILL.md`](./skills/opening-blessing-buckets/SKILL.md) |
+| EP28 🆕 | [Boss Half-HP Phase Lock & Split A/B Duel Boss 半血硬锁血与变身回血反面教材](https://gameskill.dev/labs/boss-phase-transition?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/boss-phase-transition/SKILL.md`](./skills/boss-phase-transition/SKILL.md) |
+| EP27 🆕 | [Defense-Graded Enemy Rage 怪物怒气与防守表现分 3 拍反击实验台](https://gameskill.dev/labs/defense-graded-rage?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/defense-graded-rage/SKILL.md`](./skills/defense-graded-rage/SKILL.md) |
+| EP26 🆕 | [Deterministic Crit & Charge-Stage 蓄力确定性暴击防连黑实验台](https://gameskill.dev/labs/deterministic-crit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/deterministic-crit/SKILL.md`](./skills/deterministic-crit/SKILL.md) |
+| EP25 🆕 | [Non-Railroaded Free-Trial Tutorial 非说教自由试错新手引导实验台](https://gameskill.dev/labs/non-railroaded-tutorial?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/non-railroaded-tutorial/SKILL.md`](./skills/non-railroaded-tutorial/SKILL.md) |
+| EP24 🆕 | [Cross-Act Chained "?" Events 跨幕连锁事件实验台](https://gameskill.dev/labs/cross-act-events?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/cross-act-events/SKILL.md`](./skills/cross-act-events/SKILL.md) |
+| EP23 🆕 | [Clutch Survival & Nonlinear HP Bar 丝血反杀与非线性血条暗箱实验台](https://gameskill.dev/labs/clutch-hp-illusion?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/clutch-hp-illusion/SKILL.md`](./skills/clutch-hp-illusion/SKILL.md) |
+| EP22 | [剥离解谜外露规则 + 盲点胜率曲线与 DFS 求解实验台](https://gameskill.dev/labs/puzzle-curve-solver?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/puzzle-curve-solver/SKILL.md`](./skills/puzzle-curve-solver/SKILL.md) |
+| EP21 | [三层局外渐进解锁实验台（40+30 切池 · 3.5 倍初遇）](https://gameskill.dev/labs/meta-unlock-engine?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/meta-unlock-engine/SKILL.md`](./skills/meta-unlock-engine/SKILL.md) |
+| EP20 | [固定种子节点锁防 SL 实验台（Deterministic Anti-SL）](https://gameskill.dev/labs/anti-sl-seed?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/anti-sl-seed/SKILL.md`](./skills/anti-sl-seed/SKILL.md) |
+| EP19 | [商店递增删牌经济槽实验台（15→20→25 对撞遗物）](https://gameskill.dev/labs/escalating-sink?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/escalating-sink/SKILL.md`](./skills/escalating-sink/SKILL.md) |
+| EP18 | [3 槽受控随机与稀有度保底实验台（Controlled RNG）](https://gameskill.dev/labs/controlled-rng?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/controlled-rng/SKILL.md`](./skills/controlled-rng/SKILL.md) |
+| EP17 | [篝火贪婪博弈实验台（血量即货币）](https://gameskill.dev/labs/campfire-greed?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/campfire-greed/SKILL.md`](./skills/campfire-greed/SKILL.md) |
+| EP16 | [0.3s 黄金卡面翻牌仪式实验台](https://gameskill.dev/labs/card-reveal-feel?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/card-reveal-feel/SKILL.md`](./skills/card-reveal-feel/SKILL.md) |
+| EP15 | [144 局肉鸽动态平衡节奏实验台](https://gameskill.dev/labs/balance-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/balance-lab/SKILL.md`](./skills/balance-lab/SKILL.md) |
+| EP14 | [4 层战术 AI 意图预告与破防实验台](https://gameskill.dev/labs/enemy-ai-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/enemy-ai-lab/SKILL.md`](./skills/enemy-ai-lab/SKILL.md) |
+| EP13 | [SAR 全息闪卡 3D 着色器实验台](https://gameskill.dev/labs/holo-cards?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/holo-cards/SKILL.md`](./skills/holo-cards/SKILL.md) |
+| EP12 | [4 层无按钮手牌拖拽防抖实验台](https://gameskill.dev/labs/card-hand-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/card-hand-lab/SKILL.md`](./skills/card-hand-lab/SKILL.md) |
+| EP11 | [4 层肉鸽地图路线分叉拓扑实验台](https://gameskill.dev/labs/map-route-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/map-route-lab/SKILL.md`](./skills/map-route-lab/SKILL.md) |
+| EP10 | [5 层武侠打击感微调实验台](https://gameskill.dev/labs/hit-feel?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/hit-feel/SKILL.md`](./skills/hit-feel/SKILL.md) |
+| EP07 | [正反馈遗物设计与顺序队列实验台](https://gameskill.dev/labs/relic-design?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/relic-design/SKILL.md`](./skills/relic-design/SKILL.md) |
+| EP06 | [AI 视频转游戏透明序列动画管线实验台](https://gameskill.dev/labs/video-to-sprite-animation?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/video-to-sprite-animation/SKILL.md`](./skills/video-to-sprite-animation/SKILL.md) |
 
 ## gameskill.dev 站内托管与路线图 / Hosted on gameskill.dev
 
@@ -122,11 +157,18 @@ gameskill.dev 现在把收录按做游戏的顺序分进 7 个模块，每个模
 | [程序化低模建筑 Procedural Low-Poly Buildings](https://gameskill.dev/zh/skills/procedural-lowpoly-building) 🆕 | 用代码搭风格化低模建筑：小型 ModelKit、建筑规格和校验器（地块限高、三角形预算、网格封闭朝外、部件有支撑、屋顶水平、剪影意图），渲染正侧顶和 3/4 视图并核对剪影（美术资产 · 进阶，实测 34/34） | 免费 / Free |
 | [网页音效合成 Web Audio SFX Synth](https://gameskill.dev/zh/skills/web-audio-sfx-synth) 🆕 | 不用任何音频文件，用 Web Audio API 代码生成 12 个游戏音效，配好首次点击解锁、带压缩和静音的总线、随机音高音量、声像、距离衰减和同音限流（音频 · 入门，实测 46/46） | 免费 / Free |
 | [一句话做游戏 One Sentence to Game](https://gameskill.dev/zh/skills/one-sentence-to-game) 🆕 | 适用于任何模型：一句话点子的首轮提示词模板、首轮检查清单、每轮只改一处的迭代流程和记录、复用规格模板，加一个无头 Chrome 检查器（控制台和网络错误、空白首帧、按键有无反应，输出 PASS/FAIL）；不承诺一次成功（引擎基础 · 入门，实测 26/26） | 免费 / Free |
-| [抽卡 Gacha Kit v1.1.0](https://gameskill.dev/pro/gacha-kit) | 单抽、十连、SSR 开包、翻卡和全息卡，按稀有度分级演出 | Pro（$6.9/月 · $49/年 · $79 买断） |
-| [爆款剥离解谜套件 Peel-Match Puzzle Kit v1.0.0](https://gameskill.dev/pro/peel-match-puzzle-kit) 🆕 | BFS 外露剥离引擎、DFS 100% 必可解求解器、盲点机器人调优脚本、64×64 离屏立体毛绒渲染与零资源 iOS 断音自愈 WebAudio | Pro（$6.9/月 · $49/年 · $79 买断） |
-| [游戏打磨流程 Game Polish Workflow v1.0.0](https://gameskill.dev/pro/game-polish-workflow) | 让 AI 真正把游戏改好的可复用流程：10 步打磨循环、28 条中英提示词、32 项排障与 37 项发布验收清单 | Pro（$6.9/月 · $49/年 · $79 买断） |
-| [AI 2D 美术与序列帧管线 Sprite Asset Pipeline v1.0.0](https://gameskill.dev/pro/sprite-asset-pipeline) 🆕 | FFmpeg 去绿幕溢色消除、0px 脚底锚点锁死排版、打击顿帧非线性重定时与 Phaser 3 / Godot 4 图集导出 | Pro（$6.9/月 · $49/年 · $79 买断） |
-| [肉鸽四大底层核心套件 Roguelike Core Systems Kit v1.0.0](https://gameskill.dev/pro/roguelike-core-kit) 🆕 | 3 槽受控发牌与保底、FNV-1a 确定性节点防 SL、商店递增删牌曲线（`MIN_DECK=5`）与三层局外渐进解锁引擎 | Pro（$6.9/月 · $49/年 · $79 买断） |
+| [肉鸽构筑白标起步工程 Roguelike Deckbuilder Starter (Godot 4 + Web)](https://gameskill.dev/pro/roguelike-deckbuilder-starter?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | Godot 4 + Web HTML5 双端白标完整起步工程：开局三槽赐福、无交叉 DAG 地图、手牌扇形出牌、50% Boss 锁血、商店删牌、原子存档与 1,000 局平衡 CLI | Pro（$12.9/mo · $99/yr · $149 买断） |
+| [2D 战斗特效与着色器套装 2D Combat VFX & Shader Pack (Godot 4 + Unity)](https://gameskill.dev/pro/combat-vfx-shader-pack?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | 8 套 1:1 Godot 4 (`.gdshader`) 与 Unity HLSL (`.shader`) 生产级 2D 着色器：受击闪白、去黑边、全息卡光、剑气斩击弧、Boss 冲击波与 5 合 1 画风切换 | Pro（$12.9/mo · $99/yr · $149 买断） |
+| [84 条商用战斗与卡牌音效库 84-SFX Commercial Combat & Card Audio Pack](https://gameskill.dev/pro/combat-audio-pack?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | 84 条免版税商用 WAV 音效 + Godot 4 / Unity / WebAudio 三端控制器（支持音高抖动、限流与移动端解锁） | Pro（$12.9/mo · $99/yr · $149 买断） |
+| [肉鸽战斗与首领套件 Roguelike Combat & Boss Kit](https://gameskill.dev/pro/roguelike-combat-boss-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | Boss 半血硬锁血 + 阶段护盾、攻击令牌排队导演、防守分级怒气与蓄力确定性暴击（Godot 4 + Unity C# + TS） | Pro（$12.9/mo · $99/yr · $149 买断） |
+| [肉鸽开局赐福与跨幕叙事套件 Run & Narrative Kit](https://gameskill.dev/pro/roguelike-run-narrative-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | 3 槽开局赐福分桶、跨幕连锁问号事件、非说教自由试错引导与非线性丝血反杀暗箱 | Pro（$12.9/mo · $99/yr · $149 买断） |
+| [肉鸽 DAG 地图与数值平衡套件 Map & Balance Kit](https://gameskill.dev/pro/roguelike-map-balance-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | 7 轨无交叉平面 DAG 地图生成器、144 局双轴数值平衡压测 CLI 与营火双时间线博弈 | Pro（$12.9/mo · $99/yr · $149 买断） |
+| [2D 打击感与卡牌交互套件 Combat Feel & Card UX Kit](https://gameskill.dev/pro/combat-feel-card-ux-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | 5 层打击感引擎、0.3s 黄金翻卡仪式、无按钮手牌拖拽防抖与正反馈遗物顺序队列 | Pro（$12.9/mo · $99/yr · $149 买断） |
+| [肉鸽四大底层核心套件 Roguelike Core Systems Kit](https://gameskill.dev/pro/roguelike-core-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | 3 槽受控发牌与保底、FNV-1a 确定性节点防 SL、商店递增删牌曲线（`MIN_DECK=5`）与三层局外渐进解锁引擎 | Pro（$12.9/mo · $99/yr · $149 买断） |
+| [爆款剥离解谜套件 Peel-Match Puzzle Kit](https://gameskill.dev/pro/peel-match-puzzle-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | BFS 外露剥离引擎、DFS 100% 必可解求解器、盲点机器人调优脚本、64×64 离屏立体毛绒渲染与零资源 iOS 断音自愈 WebAudio | Pro（$12.9/mo · $99/yr · $149 买断） |
+| [AI 2D 美术与序列帧管线 Sprite Asset Pipeline](https://gameskill.dev/pro/sprite-asset-pipeline?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | FFmpeg 去绿幕溢色消除、0px 脚底锚点锁死排版、打击顿帧非线性重定时与 Phaser 3 / Godot 4 图集导出 | Pro（$12.9/mo · $99/yr · $149 买断） |
+| [抽卡 Gacha Kit](https://gameskill.dev/pro/gacha-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | 单抽、十连、SSR 开包、翻卡和全息卡，按稀有度分级演出 | Pro（$12.9/mo · $99/yr · $149 买断） |
+| [游戏打磨流程 Game Polish Workflow](https://gameskill.dev/pro/game-polish-workflow?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | 让 AI 真正把游戏改好的可复用流程：10 步打磨循环、28 条中英提示词、32 项排障与 37 项发布验收清单 | Pro（$12.9/mo · $99/yr · $149 买断） |
 
 <p align="center">
   <a href="https://gameskill.dev/pro/hit-juice"><img src="assets/hit-juice.png" width="30%" alt="Hit Juice"></a>
@@ -335,7 +377,9 @@ gameskill.dev 现在把收录按做游戏的顺序分进 7 个模块，每个模
 
 ## 友情链接 / Friends
 
-- 🎮 [**gameskill.dev**](https://gameskill.dev) — 我们的游戏 Skill 项目 / our game skill project（[价格方案：$6.9/月 · $49/年 · $79 买断](https://gameskill.dev/pricing)）
+- 🎮 [**gameskill.dev**](https://gameskill.dev?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) — 25 Live 60fps Game-Feel Labs & 12 Shipped Pro Kits ([Pro Pricing: $12.9/mo · $99/yr · $149 Lifetime](https://gameskill.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill))
+- 🐦 [**@kajianAI on X**](https://x.com/kajianAI) — Weekly 60fps game-feel contrast demos & transparent Build-in-Public sprint ([Verified on TrustMRR](https://trustmrr.com/founder/kajianAI))
+- ✨ [**StarVeil AI 2.0**](https://starveilai.com?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) — Character-consistent AI comic & webtoon studio MCP (`npx skills add gdfsdjj145/starveil-comic-skill`)
 - 📺 [**抖音 @Kajian AI（90872158385）**](https://www.douyin.com/user/MS4wLjABAAAAvprPDEFPwS6EBWGZK2BcXw5i7Fid9PfNvxNFTeIFDtp4vRr7pAAUb6XUoz0nWCiO) — 游戏机制拆解与 AI 实验台更新账号
 - 🕹️ [awesome-kimi-k3-game](https://github.com/gdfsdjj145/awesome-kimi-k3-game) — Kimi K3 做游戏的可玩效果与提示词（[在线画廊](https://gdfsdjj145.github.io/awesome-kimi-k3-game/)）
 
