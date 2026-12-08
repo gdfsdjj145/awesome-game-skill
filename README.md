@@ -63,7 +63,7 @@ Or paste one line directly into your AI coding agent chat (zero signup):
 Read https://gameskill.dev/install.md and install the game-dev skill(s) for our current project.
 ```
 
-- 🎮 **25 Live 60fps Labs (`skills/`) + 124 Curated Community Entries**: Every lab skill is extracted from real Steam production (*Zhaoshi Wulin* / 《招式武林》) and verified in-browser before shipping.
+- 🎮 **25 Live 60fps Labs (`skills/`) + 126 Curated Community Entries**: Every lab skill is extracted from real Steam production (*Zhaoshi Wulin* / 《招式武林》) and verified in-browser before shipping.
 - 💎 **Need full runnable Godot 4 / Unity C# / Web source ZIPs + 84 commercial WAV SFX + 8 2D VFX shaders?** Unlock all **12 shipped [GameSkill Pro Packs](https://gameskill.dev/pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)** at **`$12.9/mo`**, **`$99/yr` (`$8.25/mo`, save 36%)**, or **`$149` Founder Lifetime** ([View Pricing](https://gameskill.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)).
 - 🐦 **Follow build-in-public 60fps demos**: **[@kajianAI on X](https://x.com/kajianAI)** · [Verified TrustMRR](https://trustmrr.com/founder/kajianAI) · [抖音 @Kajian AI](https://www.douyin.com/user/MS4wLjABAAAAvprPDEFPwS6EBWGZK2BcXw5i7Fid9PfNvxNFTeIFDtp4vRr7pAAUb6XUoz0nWCiO) · 姐妹仓库：[awesome-kimi-k3-game](https://github.com/gdfsdjj145/awesome-kimi-k3-game)
 - 🤖 **Machine-readable index**: [`data/skills.json`](data/skills.json) · [`gameskill.dev/llms.txt`](https://gameskill.dev/llms.txt)
@@ -81,7 +81,7 @@ Read https://gameskill.dev/install.md and install the game-dev skill(s) for our 
 - [Godot / Godot](#godot--godot)（6）
 - [Roblox / Roblox](#roblox--roblox)（5）
 - [其他引擎与 Web / Other Engines & Web](#其他引擎与-web--other-engines--web)（13）
-- [美术资产与角色 / Art Assets & Characters](#美术资产与角色--art-assets--characters)（46）
+- [美术资产与角色 / Art Assets & Characters](#美术资产与角色--art-assets--characters)（48）
 - [美术风格与像素 / Art Styles & Pixel Art](#美术风格与像素--art-styles--pixel-art)（5）
 - [音效 / Audio](#音效--audio)（2）
 - [测试、逆向与发布 / Testing, RE & Release](#测试逆向与发布--testing-re--release)（4）
@@ -348,6 +348,8 @@ gameskill.dev 现在把收录按做游戏的顺序分进 7 个模块，每个模
 | [claude-blender-lowpoly-humanoid](https://github.com/HUNGPHAM789/claude-blender-lowpoly-humanoid) | Claude + Blender 的 15 个 skill：用代码搭建、绑定、换装、做动画并检查低模人形角色和场景，带量化检查，不用付费资产或 API | 0 | MIT |
 | [spine-cli](https://github.com/sathyarajshetigar/spine-cli) | 命令行构建、预览和导出 Spine 2D 骨骼动画，附 Claude Code、Codex、Cursor 可用的 agent skill（CLI-Anything 结构） | 1 | 未声明 |
 | [game-ui-concept-to-figma](https://github.com/TheElderFrog/game-ui-concept-to-figma) | 游戏 UI 概念图转可编辑 Figma：透明素材切图、Figma 重建和细化的可复用 skill | 0 | 未声明 |
+| [starveil-comic-skill（game-cutscene-comic）](https://github.com/gdfsdjj145/starveil-comic-skill) | 6 套开源 MIT 漫画 Agent Skill（5 套离线免登录）：支持把 Godot/Unity/Ink 对话树与角色三视图转成 Steam 剧情过场漫画、Boss 登场卡与玩法图解条漫，含 0..1 拉框修气泡与 6 语漫画翻译规范（`npx skills add gdfsdjj145/starveil-comic-skill`） | 0 | MIT |
+| [character-turnaround-skill](https://github.com/gdfsdjj145/character-turnaround-skill) | 3 套开源 MIT 角色三视图与 AI 视频角色锁脸 Agent Skill（2 套纯离线：正交三视图提示词与多视图模型槽位锁定）+ Streamable HTTP MCP（`https://turnaroundsheet.com/api/mcp`），内置 112 套 19 图一致角色包（8 套免 Key 免费，含 3D/Sprite/漫画/视频 10 种预设，`npx skills add gdfsdjj145/character-turnaround-skill`） | 0 | MIT |
 
 ## 美术风格与像素 / Art Styles & Pixel Art
 
