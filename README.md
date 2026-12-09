@@ -20,6 +20,10 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg" alt="License: CC0-1.0"></a>
 </p>
 
+### 🎄 Advent of Game Feel (Live Dec 9–25) — 12 Playable Daily Doors
+
+Unwrap 1 playable 60fps game-feel lab + MIT `SKILL.md` every day until Christmas: **[gameskill.dev/advent](https://gameskill.dev/advent?utm_source=github&utm_medium=readme&utm_campaign=advent-2026)** (use code `XMAS20` for 20% off GameSkill Pro subscriptions).
+
 ### ⚡ Why AI-Coded Games Feel Broken — See the 60fps Contrast Live
 
 Raw LLM code writes `if (isGrounded) jump()`, lets 10 enemies attack on the same frame, and skips Boss Phase 2. Every mechanic below ships with a **zero-signup 60fps browser lab** + a **free MIT `SKILL.md`** you can drop straight into Claude Code, Cursor, or Codex:
@@ -120,6 +124,7 @@ Read https://gameskill.dev/install.md and install the game-dev skill(s) for our 
 | EP10 | [5 层武侠打击感微调实验台](https://gameskill.dev/labs/hit-feel?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/hit-feel/SKILL.md`](./skills/hit-feel/SKILL.md) |
 | EP07 | [正反馈遗物设计与顺序队列实验台](https://gameskill.dev/labs/relic-design?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/relic-design/SKILL.md`](./skills/relic-design/SKILL.md) |
 | EP06 | [AI 视频转游戏透明序列动画管线实验台](https://gameskill.dev/labs/video-to-sprite-animation?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/video-to-sprite-animation/SKILL.md`](./skills/video-to-sprite-animation/SKILL.md) |
+| NEW | [Nano Banana 3 透明序列帧转 2D 引擎动画契约（防飘脚锚点 + 预乘缩图 + Hit-Stop）](https://gameskill.dev/skills/nano-banana-3-sprite-sheet?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/nano-banana-3-sprite-sheet/SKILL.md`](./skills/nano-banana-3-sprite-sheet/SKILL.md) |
 
 ## gameskill.dev 站内托管与路线图 / Hosted on gameskill.dev
 
