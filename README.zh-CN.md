@@ -1,0 +1,219 @@
+<div align="center">
+
+# 🎮 GameSkill — AI 游戏手感与多引擎工程 Agent Skills
+
+**告别 AI 写游戏“像砍空气、像 PPT”——给 Claude Code、Codex、Cursor、Antigravity 装上真正的 60fps / 3A 游戏手感。**
+
+[**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**⚡ GameFeel 旗舰 5 痛点实时对比台**](https://gameskill.dev/zh/game-feel-skill?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) · [**🕹️ 免费在线试玩 28 个实验台**](https://gameskill.dev/zh/labs?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)
+
+[![免费 Skills](https://img.shields.io/badge/免费开源_Skills-33-10b981?style=flat-square)](#仓库内全部-31-个免费-skill-一览)
+[![60fps 在线实验台](https://img.shields.io/badge/60fps_&_3D_交互实验台-28-f59e0b?style=flat-square)](https://gameskill.dev/zh/labs?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)
+[![支持引擎](https://img.shields.io/badge/支持引擎-Godot_4_%7C_Unity_C%23_%7C_Web_TS-6366f1?style=flat-square)](https://gameskill.dev/zh/game-feel-skill?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)
+[![MIT 协议](https://img.shields.io/badge/开源协议-MIT-22c55e?style=flat-square)](./LICENSE)
+
+</div>
+
+---
+
+## 为什么要做 GameSkill？
+
+AI 编程助手 3 分钟就能写出能跑的玩法逻辑，但 **95% 的 AI 原型手感僵硬得没法玩**：
+- 攻击只有 `hp -= 24`，没有 **65ms 打击顿帧（Hit-Stop）**、受击闪白、创伤震屏与音高微抖音效；
+- 跳跃只写 `if (isOnFloor) jump()`，没有 **110ms 土狼时间 + 120ms 跳跃预输入**，悬崖边一半按跳直接被吞；
+- 翻滚只改位移不关 **Hurtbox 受击碰撞盒**，迎面滚过 Boss 巨剑照样被空气刀擦死；
+- 3D 开放世界不做 **6 平面视锥剔除（Frustum Culling）** 帧率暴跌，肉鸽发牌纯随机连黑 4 把逼退玩家。
+
+本仓库内所有 Skill 全部提炼自真实在研武侠肉鸽《招式武林》工程实践，并在 [**gameskill.dev**](https://gameskill.dev/zh/game-feel-skill?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 配备 **60fps / 3D 浏览器实时对比沙盒**——**先动手试玩验货，满意再一行命令装进你的仓库。**
+
+---
+
+## ⚡ 一行命令安装（支持所有主流编程 Agent）
+
+### 方式 A — 使用 `skills` CLI 一键拉取（适配 Claude Code / Codex / Cursor / Windsurf / Antigravity）
+
+```bash
+# 一键安装全部 33 个免费游戏手感与机制 Skill
+npx skills add gdfsdjj145/awesome-game-skill
+
+# 或按需安装单个核心手感 / MIT 网页游戏套件
+npx skills add gdfsdjj145/awesome-game-skill --skill hit-feel
+npx skills add gdfsdjj145/awesome-game-skill --skill dodge-roll-iframes
+npx skills add gdfsdjj145/awesome-game-skill --skill coyote-time-jump-buffer
+npx skills add gdfsdjj145/awesome-game-skill --skill hit-juice
+```
+
+### 方式 B — 免装 CLI，直接复制一句话发给你的 AI 助手
+
+```text
+阅读 https://gameskill.dev/install.md 并按里面的工程规范接入到我的游戏项目中。
+```
+
+---
+
+## 🎬 动图实机预览（点击任意卡片直接在线 60fps 试玩）
+
+> 强烈推荐体验旗舰单品页 **5 行翻车代码 vs 3A 手感实时对比台**：[**gameskill.dev/zh/game-feel-skill →**](https://gameskill.dev/zh/game-feel-skill?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)
+
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <a href="https://gameskill.dev/pro/hit-juice?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill">
+        <img src="https://gameskill.dev/pro-media/hit-juice/preview-zh.gif" alt="打击感 Hit Juice" width="100%" />
+      </a>
+      <br />
+      <sub><b>🟢 MIT 免费源码</b></sub><br />
+      <a href="https://gameskill.dev/pro/hit-juice?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>打击感 Hit Juice</b></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://gameskill.dev/pro/screen-transition-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill">
+        <img src="https://gameskill.dev/pro-media/screen-transition-kit/preview-zh.gif" alt="转场 Screen Transition Kit" width="100%" />
+      </a>
+      <br />
+      <sub><b>🟢 MIT 免费源码</b></sub><br />
+      <a href="https://gameskill.dev/pro/screen-transition-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>转场 Screen Transition Kit</b></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://gameskill.dev/pro/game-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill">
+        <img src="https://gameskill.dev/pro-media/game-ui-kit/preview-zh.gif" alt="游戏 UI Game UI Kit" width="100%" />
+      </a>
+      <br />
+      <sub><b>🟢 MIT 免费源码</b></sub><br />
+      <a href="https://gameskill.dev/pro/game-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>游戏 UI Game UI Kit</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <a href="https://gameskill.dev/pro/combat-vfx-shader-pack?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill">
+        <img src="https://gameskill.dev/pro-media/combat-vfx-shader-pack/preview-zh.gif" alt="2D 战斗特效与着色器套装（Godot 4 + Unity 12 合 1）" width="100%" />
+      </a>
+      <br />
+      <sub><b>⚡ Pro 多引擎工程</b></sub><br />
+      <a href="https://gameskill.dev/pro/combat-vfx-shader-pack?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>2D 战斗特效与着色器套装（Godot 4 + Unity 12 合 1）</b></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://gameskill.dev/pro/roguelike-deckbuilder-starter?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill">
+        <img src="https://gameskill.dev/pro-media/roguelike-deckbuilder-starter/preview-zh.gif" alt="肉鸽构筑白标起步工程（Godot 4 + Web + 平衡表）" width="100%" />
+      </a>
+      <br />
+      <sub><b>⚡ Pro 多引擎工程</b></sub><br />
+      <a href="https://gameskill.dev/pro/roguelike-deckbuilder-starter?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>肉鸽构筑白标起步工程（Godot 4 + Web + 平衡表）</b></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://gameskill.dev/pro/combat-audio-pack?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill">
+        <img src="https://gameskill.dev/pro-media/combat-audio-pack/preview-zh.gif" alt="89 条商用战斗/环境音 WAV 库 + AI 音乐无缝循环母带套件" width="100%" />
+      </a>
+      <br />
+      <sub><b>⚡ Pro 多引擎工程</b></sub><br />
+      <a href="https://gameskill.dev/pro/combat-audio-pack?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>89 条商用战斗/环境音 WAV 库 + AI 音乐无缝循环母带套件</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <a href="https://gameskill.dev/pro/combat-feel-card-ux-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill">
+        <img src="https://gameskill.dev/pro-media/combat-feel-card-ux-kit/preview-zh.gif" alt="2D 打击感与卡牌交互套件 Combat Feel & Card UX Kit" width="100%" />
+      </a>
+      <br />
+      <sub><b>⚡ Pro 多引擎工程</b></sub><br />
+      <a href="https://gameskill.dev/pro/combat-feel-card-ux-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>2D 打击感与卡牌交互套件 Combat Feel & Card UX Kit</b></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://gameskill.dev/pro/roguelike-combat-boss-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill">
+        <img src="https://gameskill.dev/pro-media/roguelike-combat-boss-kit/preview-zh.gif" alt="肉鸽战斗与首领套件 Roguelike Combat & Boss Kit" width="100%" />
+      </a>
+      <br />
+      <sub><b>⚡ Pro 多引擎工程</b></sub><br />
+      <a href="https://gameskill.dev/pro/roguelike-combat-boss-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>肉鸽战斗与首领套件 Roguelike Combat & Boss Kit</b></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://gameskill.dev/pro/sprite-asset-pipeline?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill">
+        <img src="https://gameskill.dev/pro-media/sprite-asset-pipeline/preview-zh.gif" alt="AI 2D 序列帧管线与免绑骨弹簧立绘驱动套件" width="100%" />
+      </a>
+      <br />
+      <sub><b>⚡ Pro 多引擎工程</b></sub><br />
+      <a href="https://gameskill.dev/pro/sprite-asset-pipeline?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>AI 2D 序列帧管线与免绑骨弹簧立绘驱动套件</b></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📦 仓库内全部 33 个免费 Skill 一览
+
+### 1. 免费 MIT 网页游戏源码套件（自带零依赖 ES Module 源码与可运行 Demo）
+
+| Skill ID | 套件名称与规范 | 交付内容 | 在线试玩 |
+| --- | --- | --- | --- |
+| `hit-juice` | **[打击感 Hit Juice](./skills/hit-juice/SKILL.zh-CN.md)** *(MIT 完整模块)* | 给 2D 网页游戏加打击感：创伤值震屏、命中停顿、闪白、挤压拉伸、击退、火花、伤害飘字和手机震动。 | [▶ 在线 Demo](https://gameskill.dev/zh/pro/hit-juice?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `screen-transition-kit` | **[转场 Screen Transition Kit](./skills/screen-transition-kit/SKILL.zh-CN.md)** *(MIT 完整模块)* | 网页游戏场景转场：淡入淡出、圆形收缩、菱形、像素块、百叶窗、斜切、幕布，支持 await。 | [▶ 在线 Demo](https://gameskill.dev/zh/pro/screen-transition-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `game-ui-kit` | **[游戏 UI Game UI Kit](./skills/game-ui-kit/SKILL.zh-CN.md)** *(MIT 完整模块)* | 常用游戏 UI：带残血延迟的血条、技能冷却按钮、打字机对话框、通知、连击、魔法阵和烟花，三套主题。 | [▶ 在线 Demo](https://gameskill.dev/zh/pro/game-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+
+### 2. 打击感、3D 动作与视觉反馈（8 个 Skill）
+
+| Skill ID | 期数与 SKILL.md | 核心工程规范 | 60fps / 3D 实验台 |
+| --- | --- | --- | --- |
+| `dodge-roll-iframes` | **EP35** · [翻滚钻进刀口为啥不掉血？无敌帧与受击盒实验台](./skills/dodge-roll-iframes/SKILL.md) | 巨剑迎面劈来一头翻滚钻进刀口，大剑横穿肚子居然 0 掉血？亲手按 Space 翻滚 + 开 0.25x 慢放透视「起滚 300ms 关掉全身受击盒」，再对比快慢刀抓后摇与 0ms 无敌帧一刀秒！ | [▶ 在线试玩](https://gameskill.dev/zh/labs/dodge-roll-iframes?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `coyote-time-jump-buffer` | **EP32** · [脚都踩出悬崖了为啥还能蹬空气起跳？土狼时间实验台](./skills/coyote-time-jump-buffer/SKILL.md) | 跑出悬崖外 +65ms 才按跳：AI 原始 isGrounded 直接吞键坠崖，蔚蓝同款 110ms 土狼时间 + 120ms 跳跃预输入让你「蹬空气起跳」稳登对岸！一键 0.35x 慢放透视隐形空气桥。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/coyote-time-jump-buffer?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `clutch-hp-illusion` | **EP23** · [为什么游戏里总能丝血反杀？3 大策划暗箱实验台](./skills/clutch-hp-illusion/SKILL.md) | 你以为自己操作封神，其实全是策划后台演给你看的！亲手开关对比「25%真血画成10%红丝 + 1 HP 锁血不秒杀 + 120 BPM 红框心跳反杀」。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/clutch-hp-illusion?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `card-reveal-feel` | **EP16** · [0.3 秒金卡蓄力抽卡仪式感](./skills/card-reveal-feel/SKILL.md) | 同一张金卡原画一笔不改，亲手对比 0.00s 秒弹发传单 vs 0.30s 蓄力泄光炸开的多巴胺差距。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/card-reveal-feel?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `hit-feel` | **EP10** · [5 层武侠打击感实验台](./skills/hit-feel/SKILL.md) | 逐层开关 5 个实战细节，亲眼见证 AI 写的“隔空打空气”变成拳拳到肉的武侠重击。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/hit-feel?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `holo-cards` | **EP13** · [SAR 全息闪卡 3D 着色器实验台](./skills/holo-cards/SKILL.md) | 原画一笔不改，全靠代码实时算出 3D 倾摆、8 层金属卡边、分区彩虹光栅与斜向扫光。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/holo-cards?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `card-hand-lab` | **EP12** · [4 层无按钮手牌拖拽防抖实验台](./skills/card-hand-lab/SKILL.md) | 删掉挡视野的黑框弹窗和确认按钮：锁死邻牌 0 位移、独立窄热区、上拖过线松手即发。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/card-hand-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `video-to-sprite-animation` | **EP06** · [AI 视频转游戏透明序列动画（猛虎拳）](./skills/video-to-sprite-animation/SKILL.md) | 把 4.5 秒黑底 AI 视频抠成无黑边、不漂移、带火焰柔光与顿帧的 1.88 秒游戏大招。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/video-to-sprite-animation?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+
+### 3. 肉鸽系统、3D 性能优化与首领 AI（14 个 Skill）
+
+| Skill ID | 期数与 SKILL.md | 核心工程规范 | 60fps / 3D 实验台 |
+| --- | --- | --- | --- |
+| `leash-aggro-reset` | **EP34** · [怪剩一丝血退两步为啥满血回家？仇恨拉脱红圈实验台](./skills/leash-aggro-reset/SKILL.md) | 大怪磨到 6% 一丝血，退两步拉扯突然血条一绿秒回 100% 失忆回家？亲手拖拽角色透视营地脚下的「隐形警戒红圈」，再一键敲碎红圈看大怪带着全营小弟冲进新手村团灭萌新！ | [▶ 在线试玩](https://gameskill.dev/zh/labs/leash-aggro-reset?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `frustum-culling` | **EP33** · [超大开放世界手机为啥带得动？视锥剔除 3D 沙盘实验台](./skills/frustum-culling/SKILL.md) | 整座立体小镇满街建筑，手机为啥能丝滑 60 帧？因为你看不见的背后全被代码删空了！亲手拖动镜头转头看「眼前秒长、身后蒸发」，再关掉剔除体验全城同画暴跌成 3 帧 PPT！ | [▶ 在线试玩](https://gameskill.dev/zh/labs/frustum-culling?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `stealth-grass-vision` | **EP31** · [蹲进矮草丛怪贴脸为啥看不见？隐身触发框实验台](./skills/stealth-grass-vision/SKILL.md) | 亲手拖动背着大剑、露着脑袋的角色跨过矮草底下的「隐身触发框」：脚尖踩进 2px 视野自动绕框，迈出半步开关一断秒被发现！一键切换王者/逃跑吧少年方形草、刺客信条与 3A 渐变警戒。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/stealth-grass-vision?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `attack-token-queue` | **EP30** · [十个怪围殴为啥总一个一个上？攻击令牌导演实验台](./skills/attack-token-queue/SKILL.md) | 60fps 实时围殴道场：一键对比「无令牌 10 怪齐殴 1.5 秒蒸发」vs 师父 / 蝙蝠侠同款「Attack Token 攻击令牌排队 + 340ms 错峰弹反 + 外圈游走放狠话」，还能亲自按 F 弹反 / 空格闪避！ | [▶ 在线试玩](https://gameskill.dev/zh/labs/attack-token-queue?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `opening-blessing-buckets` | **EP29** · [肉鸽开局三选一怎么分桶？3 槽架构 + 新牌插队暗箱](./skills/opening-blessing-buckets/SKILL.md) | 开局三选一不是白给福利，是策划给你的性格测试！60fps Canvas 神坛上手玩：求稳零负面、流派定调（藏着刚解锁新牌首位插队）、三号槽烈拳印配旧伤豪赌，还能一键复现旧版 8 混抽 3 副作用翻车！ | [▶ 在线试玩](https://gameskill.dev/zh/labs/opening-blessing-buckets?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `boss-phase-transition` | **EP28** · [为啥 Boss 半血一定要变身？3 条硬规则切出双高潮](./skills/boss-phase-transition/SKILL.md) | 变身不是虐你，是怕你后半场打瞌睡！实测《招式武林》4 位半血首领 + 藏锋老祖三段硬锁（100 血吃 -70 爆发强卡在 45！），送盾加伤绝不回血，变身换招逼你换打法。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/boss-phase-transition?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `defense-graded-rage` | **EP27** · [怪大招忽轻忽重？3 条硬规则把怒气做成防守表现分](./skills/defense-graded-rage/SKILL.md) | 大招轻重真不是看脸！亲手过招《招式武林》狂躁兽：前两拍稳挡控在 2/4 怒（大招压到 5），硬吃飙满 4/4（大招 7），放完清零自挂破绽 +50% 反打！ | [▶ 在线试玩](https://gameskill.dev/zh/labs/defense-graded-rage?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `non-railroaded-tutorial` | **EP25** · [为啥玩家总想跳过新手教程？3 招自由试错架构实验台](./skills/non-railroaded-tutorial/SKILL.md) | 砍掉灰屏按头弹窗！实机对比「全按钮放行真牌堆 + bell_credit 真实格挡因果归因（抓假过关）+ 1 HP 切磋锁与 target(t) 单步高亮」。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/non-railroaded-tutorial?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `cross-act-events` | **EP24** · [做肉鸽别写一次性问号！3 层跨区连锁事件实验台](./skills/cross-act-events/SKILL.md) | 拆开《招式武林》寒铁铸剑 3 幕黑盒：亲手在二区选「落袋为安 flag=9 断链」或「忍住赌三区奇宝」，实测 200 局优先队列插队 + 10 幕复用 4 图省 60% 美术。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/cross-act-events?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `puzzle-curve-solver` | **EP22** · [解谜 100% 可解证明 & 盲点胜率调优台](./skills/puzzle-curve-solver/SKILL.md) | 爆款拆毛线 / 羊了个羊为何上头却不死难？亲手拆一局 + 跑 40 局盲点机器人 + 看 DFS 100% 可解证明。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/puzzle-curve-solver?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `anti-sl-seed` | **EP20** · [固定种子 · 防 SL 刷档黑盒实验台](./skills/anti-sl-seed/SKILL.md) | 为什么好游戏都在偷偷防玩家 SL 刷档？现场按 Alt+F4 强退赌坊对比固定种子锁死 vs 战斗手滑留缝。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/anti-sl-seed?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `controlled-rng` | **EP18** · [受控随机 · 3 槽发牌实验台](./skills/controlled-rng/SKILL.md) | 为什么好游戏的随机发牌从来不是真随机？亲手对比真随机红温 vs 顺手/惊喜/保底三槽算法。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/controlled-rng?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `map-route-lab` | **EP11** · [肉鸽地图 · 4 层真选择拓扑实验台](./skills/map-route-lab/SKILL.md) | 治好 AI 写出的独木桥假选择地图：0% 首层合并、7 车道防交叉、≥55% 双出口、精英必给绕行路。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/map-route-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `enemy-ai-lab` | **EP14** · [4 层怪物 AI 博弈与破盾失衡实验台](./skills/enemy-ai-lab/SKILL.md) | 消灭连打 8 回合的假休整木桩：真实 0 伤空档、准确意图预告、现场出拳打碎护盾中断 14 伤重拳。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/enemy-ai-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+
+### 4. 受控随机、构筑经济与局外成长（6 个 Skill）
+
+| Skill ID | 期数与 SKILL.md | 核心工程规范 | 60fps / 3D 实验台 |
+| --- | --- | --- | --- |
+| `deterministic-crit` | **EP26** · [50%暴击连黑五刀？3 条硬公式把看脸改成攒满必暴](./skills/deterministic-crit/SKILL.md) | 实算 50 刀连黑 5 次概率高达 55.2%！亲手试玩《招式武林》藏锋剑：0 行动并鞘蓄锋一回合攒满 3 阶，双通道锁死 100% 会心打出 17×1.5=25 稳暴收尾。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/deterministic-crit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `meta-unlock-engine` | **EP21** · [三层局外解锁引擎实验台（渐进解锁）](./skills/meta-unlock-engine/SKILL.md) | 做肉鸽千万别开局全解锁！亲手实测 40+30 切池零膨胀、双轨启封防卡死，以及下 2 局 ×3.5 初遇加权。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/meta-unlock-engine?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `escalating-sink` | **EP19** · [商店删牌 · 递增减法出口实验台](./skills/escalating-sink/SKILL.md) | 为什么好游戏的商店里，扔牌不仅收费还越删越贵？亲手对比不给删/免费删/递增删（15→20→25）三极端。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/escalating-sink?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `balance-lab` | **EP15** · [144 局肉鸽数值平衡防崩实验台](./skills/balance-lab/SKILL.md) | 为什么把怪攻击 +1 反而把弱角色打崩？144 局同种子实测对照：砍掉全局加攻，改用分段血量倍率。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/balance-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `campfire-greed` | **EP17** · [营火三选一 · 血量即货币双时间线实验台](./skills/campfire-greed/SKILL.md) | 半血 24/48 进首领前营火，为什么高手几乎从不点回血？亲手推演回血 vs 练功两条平行时间线。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/campfire-greed?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `relic-design` | **EP07** · [正向遗物设计与防死循环排队实验台](./skills/relic-design/SKILL.md) | 治好 AI 给遗物乱塞负面惩罚的套路病：70 件纯正向加强宝物 + 严格 1→2→3 触发顺序零死循环。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/relic-design?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+
+
+### 5. 旗舰实战专题契约（2 个独家 Skill）
+
+| Skill ID | 规范文档 | 核心内容 | 线上入口 |
+| --- | --- | --- | --- |
+| `nano-banana-3-sprite-sheet` | **[Nano Banana 3 透明序列帧转 2D 引擎动画](./skills/nano-banana-3-sprite-sheet/SKILL.md)** | 解决 AI 透明序列帧 4 大引擎翻车：脚底锚点锁死防飘脚、预乘缩图去黑边、非均匀顿帧节奏与图集自检 | [▶ 专题页](https://gameskill.dev/skills/nano-banana-3-sprite-sheet?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `roguelike-deck-trap-audit` | **[5.9 万行真 Steam 肉鸽卡牌架构复盘契约](./skills/roguelike-deck-trap-audit/SKILL.md)** | 消除 LLM 必踩的 3 大深坑：40 牌 34 陷阱构筑稀释、120Hz 弹簧手牌防打架与 4 总线动态闪避音频 | [▶ 旗舰页](https://gameskill.dev/zh/game-feel-skill?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+
+---
+
+## 🚀 需要 Godot 4 + Unity C#/HLSL + 89 条商用 WAV 完整多引擎生产包？
+
+本仓库全部 **33 个 Skill** 与线上 **28 个交互实验台** 永久免费（MIT 协议，免登录）。
+
+当你准备正式立项冲 Steam、移动端或小游戏商业化，不想从零手搓着色器、母带音效循环与千局数值压测工具时，[**GameSkill Pro**](https://gameskill.dev/zh/game-feel-skill?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 一次解锁：
+- **12 套已交付商业级多引擎源码包**（1:1 配齐 **Godot 4.3+ GDScript**、**Unity C# / URP** 与 **Web TypeScript** 可运行工程）；
+- **12 套 2D 战斗与画风着色器（双引擎共 24 份源码）**：受击闪白、溶解灼烧、刀光残影、冲击波扭曲、CRT 复古屏、全息闪卡、边缘发光、视野草丛、调色板换肤等；
+- **89 条 44.1kHz 免版税母带 WAV 实文件**（6 大战斗/卡牌/UI 音效库）+ **Suno/Udio AI 音乐零爆音无缝循环裁切 CLI**；
+- **肉鸽卡牌白标起步完整工程**（自带 1,000 局无头蒙特卡洛平衡压测门禁）。
+
+👉 [**前往 `gameskill.dev/zh/game-feel-skill` 在线检阅全部源码清单（早鸟 5 折 · 折合 $4.08/月 或 $79 终身买断，支持微信支付） →**](https://gameskill.dev/zh/game-feel-skill?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)
+
+---
+
+## 开源协议
+
+MIT © [GameSkill (gameskill.dev)](https://gameskill.dev/zh?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) · X 关注 [**@kajianAI**](https://x.com/kajianAI)

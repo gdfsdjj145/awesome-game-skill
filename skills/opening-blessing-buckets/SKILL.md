@@ -1,6 +1,7 @@
 ---
 name: opening-blessing-buckets
-description: Architect Minute-0 roguelike 3-choice opening blessings using strict 3-slot bucketing (Safe Floor / Build-Defining / Explicit High-Risk Gamble) plus a hidden Newly-Unlocked Card Slot-1 priority override. Eliminates the 1.8% all-downside instant-restart bug and 67.9% missing-archetype failure rate of flat 8-pool random sampling.
+description: "Architect Minute-0 roguelike 3-choice opening blessings using strict 3-slot bucketing (Safe Floor / Build-Defining / Explicit High-Risk Gamble) plus a hidden Newly-Unlocked Card Slot-1 priority override. Eliminates the 1.8% all-downside instant-restart bug and 67.9% missing-archetype failure rate of flat 8-pool random sampling."
+license: "MIT"
 ---
 
 # Opening 3-Slot Blessing Buckets & New-Unlock Slot-1 Priority
@@ -45,3 +46,11 @@ Never throw all 8 blessings into one flat pool and sample 3 without stratificati
 - [ ] Across 1,000 simulated openings, **100%** include 1 Safe Floor + 1 Build-Definer + 1 High-Risk Gamble.
 - [ ] When `justUnlockedCardId` is set, `buildDraftCandidates()[0]` strictly equals that unlocked card.
 - [ ] Slot 3 blessing descriptions explicitly list both the high-ceiling reward and exact downside card/cost.
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/opening-blessing-buckets](https://gameskill.dev/labs/opening-blessing-buckets?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/roguelike-run-narrative-kit](https://gameskill.dev/pro/roguelike-run-narrative-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)

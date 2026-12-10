@@ -1,6 +1,7 @@
 ---
 name: boss-phase-transition
-description: Design multi-phase boss fights for roguelike deckbuilders, RPGs, and action games that keep second-half tension high without frustrating players: one-shot HP threshold gates (if hp <= threshold && !transformed) plus hard phase-boundary HP clamps on multi-phase final bosses (e.g. 148 HP -> 96 -> 45 clamp prevents a -70 burst from skipping Phase 2), shield-and-damage rewards with strictly zero boss HP healing (+6/+8/+10/+12 temporary shield instead of refilling HP), and moveset upgrades (more hits 4x2->4x3, heavier blows 14->17, faster tempo) that split one long battle into two climax acts.
+description: "Design multi-phase boss fights for roguelike deckbuilders, RPGs, and action games that keep second-half tension high without frustrating players: one-shot HP threshold gates (if hp <= threshold && !transformed) plus hard phase-boundary HP clamps on multi-phase final bosses (e.g. 148 HP -> 96 -> 45 clamp prevents a -70 burst from skipping Phase 2), shield-and-damage rewards with strictly zero boss HP healing (+6/+8/+10/+12 temporary shield instead of refilling HP), and moveset upgrades (more hits 4x2->4x3, heavier blows 14->17, faster tempo) that split one long battle into two climax acts."
+license: "MIT"
 ---
 
 # Boss Half-HP Phase Transition & Hard Phase-Lock Contract
@@ -35,3 +36,11 @@ Half-HP boss transformations are **not** designed to torture players — they ex
 - [ ] Multi-phase final boss clamps massive single-hit overflow cleanly at the phase floor (e.g. `100 - 70 -> 45 HP`).
 - [ ] Boss HP never increases on phase transition (`bossHeal === 0`); tension comes strictly from temporary Shield + upgraded intent.
 - [ ] Phase 2+ visibly changes the enemy's telegraph/intent (more hits, heavier single blow, or faster cadence).
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/boss-phase-transition](https://gameskill.dev/labs/boss-phase-transition?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/roguelike-combat-boss-kit](https://gameskill.dev/pro/roguelike-combat-boss-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)

@@ -1,6 +1,7 @@
 ---
 name: roguelike-deck-trap-audit
-description: Battle-tested architecture & balance audit contracts extracted from 2 months (59,094 LOC, 736 tests) of a real Steam Godot 4 roguelike deckbuilder. Eliminates the 3 hidden traps LLMs always ship — deck dilution inversion where starter decks beat built decks (34/40 trap cards), tween-fighting sluggish hand cards (120Hz damped spring + <1ms drag cancel), and flat mono combat audio (4-bus stereo panning + dynamic impact ducking).
+description: "Battle-tested architecture & balance audit contracts extracted from 2 months (59,094 LOC, 736 tests) of a real Steam Godot 4 roguelike deckbuilder. Eliminates the 3 hidden traps LLMs always ship — deck dilution inversion where starter decks beat built decks (34/40 trap cards), tween-fighting sluggish hand cards (120Hz damped spring + <1ms drag cancel), and flat mono combat audio (4-bus stereo panning + dynamic impact ducking)."
+license: "MIT"
 ---
 
 # Roguelike Deckbuilder 2-Month Graduation Contract

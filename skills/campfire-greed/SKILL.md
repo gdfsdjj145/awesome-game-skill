@@ -1,6 +1,7 @@
 ---
-name: campfire-risk-reward
-description: Design high-tension roguelike Campfire / Rest Site choices using the "HP is a Currency" principle: mutually exclusive 3-way opportunity costs (Heal vs Card Upgrade vs Core Art Training) mathematically calibrated so half-HP pre-boss decisions create real tension between survival and snowballing.
+name: campfire-greed
+description: "Design high-tension roguelike Campfire / Rest Site choices using the \\\"HP is a Currency\\\" principle: mutually exclusive 3-way opportunity costs (Heal vs Card Upgrade vs Core Art Training) mathematically calibrated so half-HP pre-boss decisions create real tension between survival and snowballing."
+license: "MIT"
 ---
 
 # High-Tension Campfire / Rest Site Design ("HP Is a Currency")
@@ -23,3 +24,11 @@ Offer 3 options across distinct strategic axes — confirming one immediately co
 - Clearly disable/hide an option if all eligible targets are maxed out; never waste a node.
 - Backing out of an upgrade selection screen must NEVER consume the rest site.
 - Keep in-run upgrades scoped strictly to the current run (isolated from permanent meta unlocks).
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/campfire-greed](https://gameskill.dev/labs/campfire-greed?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/roguelike-map-balance-kit](https://gameskill.dev/pro/roguelike-map-balance-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)

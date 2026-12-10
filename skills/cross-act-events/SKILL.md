@@ -1,6 +1,7 @@
 ---
 name: cross-act-events
-description: Replace forgettable one-off random "?" events in roguelike games with a 3-layer cross-act chained event architecture: a 3-act delayed state machine (chain_flags with Act 1 hook, Act 2 temptation cash-out fork setting flag=9, and Act 3 doubled payoff), guaranteed next-act priority queue injection (active_chain_continuations + seen_events deduplication so quests never sink into the RNG pool), and SCENE_ALIASES art reuse (mapping 10 story acts across 4 chains onto 4 shared scene assets to save 60% illustration cost).
+description: "Replace forgettable one-off random \\\"?\\\" events in roguelike games with a 3-layer cross-act chained event architecture: a 3-act delayed state machine (chain_flags with Act 1 hook, Act 2 temptation cash-out fork setting flag=9, and Act 3 doubled payoff), guaranteed next-act priority queue injection (active_chain_continuations + seen_events deduplication so quests never sink into the RNG pool), and SCENE_ALIASES art reuse (mapping 10 story acts across 4 chains onto 4 shared scene assets to save 60% illustration cost)."
+license: "MIT"
 ---
 
 # Cross-Act Chained "?" Events Contract
@@ -31,3 +32,11 @@ description: Replace forgettable one-off random "?" events in roguelike games wi
 - [ ] Choosing Act 1 hook (`flag = 1`) + Act 2 resist (`flag = 2`) achieves **100% Act 2 and Act 3 delivery** across 200 simulated runs when `priorityQueue` is enabled.
 - [ ] Regular filler events never repeat within the same run (`seen_events` deduplication).
 - [ ] Every chained event ID resolves through `SCENE_ALIASES` to a valid shared backdrop key with `>= 50%` asset reuse savings.
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/cross-act-events](https://gameskill.dev/labs/cross-act-events?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/roguelike-run-narrative-kit](https://gameskill.dev/pro/roguelike-run-narrative-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)

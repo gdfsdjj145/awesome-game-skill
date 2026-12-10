@@ -1,6 +1,7 @@
 ---
 name: puzzle-curve-solver
-description: Design and verify viral peel-and-match / pixel-flow / knit-unravel casual puzzle levels with exact color conservation, perimeter BFS exposure, a bounded heuristic DFS 5-slot solvability proof, and Monte Carlo blind-bot difficulty curve tuning (100% -> 82% -> 58% -> 36%). Use whenever building slot-based casual puzzles that must feel tense without unwinnable deadlocks.
+description: "Design and verify viral peel-and-match / pixel-flow / knit-unravel casual puzzle levels with exact color conservation, perimeter BFS exposure, a bounded heuristic DFS 5-slot solvability proof, and Monte Carlo blind-bot difficulty curve tuning (100% -> 82% -> 58% -> 36%). Use whenever building slot-based casual puzzles that must feel tense without unwinnable deadlocks."
+license: "MIT"
 ---
 
 # Solvable Puzzle Curve & Blind-Bot Difficulty Tuner
@@ -28,3 +29,11 @@ Casual peel-and-match puzzles (*Pixel Flow*, *Knit Out*, *Yarn Unravel*, *Sheep-
 - [ ] Every level clears in real-time playback following the DFS solver path with 5 slots and 0 boosters.
 - [ ] Blind-bot win rate follows the breather -> lift -> climax sawtooth without dropping below `22%`.
 - [ ] Need the ready-to-drop JS engine, 64×64 offscreen yarn sprite renderer & zero-asset iOS-safe WebAudio engine? See GameSkill Pro: https://gameskill.dev/pro/peel-match-puzzle-kit
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/puzzle-curve-solver](https://gameskill.dev/labs/puzzle-curve-solver?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/peel-match-puzzle-kit](https://gameskill.dev/pro/peel-match-puzzle-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)

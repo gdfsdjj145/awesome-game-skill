@@ -1,6 +1,7 @@
 ---
 name: coyote-time-jump-buffer
-description: Implement responsive 2D/3D platformer jumping with Coyote Time (85–145ms post-ledge grace), Jump Input Buffer (100–150ms pre-landing queue), Variable Jump Cut, and Ledge Edge Nudge so players never lose cliff jumps to frame-exact input jitter.
+description: "Implement responsive 2D/3D platformer jumping with Coyote Time (85–145ms post-ledge grace), Jump Input Buffer (100–150ms pre-landing queue), Variable Jump Cut, and Ledge Edge Nudge so players never lose cliff jumps to frame-exact input jitter."
+license: "MIT"
 ---
 
 # Coyote Time & Jump Input Buffer (EP32)
@@ -59,3 +60,11 @@ if (jumpJustReleased && vy < -140) {
 - [ ] Pressing Jump `-75ms` before touching ground triggers a frame-1 bounce jump with `jumpBufferMs = 120ms` and is eaten with `0ms`.
 - [ ] Triggering a Coyote Jump zeroes `coyoteTimerMs` immediately so no accidental double-jump occurs.
 - [ ] Across a 200-trial human-jitter test (`-55ms..+105ms`), Production config clears `>= 90%` vs `< 50%` for naive `0ms` checks.
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/coyote-time-jump-buffer](https://gameskill.dev/labs/coyote-time-jump-buffer?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/combat-feel-card-ux-kit](https://gameskill.dev/pro/combat-feel-card-ux-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)

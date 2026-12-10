@@ -1,6 +1,7 @@
 ---
-name: hit-feel-5-layers
-description: Add crisp 5-layer combat hit feel to any 2D game (Distance Bridge, Hit-Stop, 2-Frame Pure White Flash + 4-Frame Tint, Front Impact Core + Squash/Knockback, and ±18px Staggered Damage Numbers + 3-Band Layered SFX). Use whenever AI-generated attacks feel floaty, weak, or like hitting air.
+name: hit-feel
+description: "Add crisp 5-layer combat hit feel to any 2D game (Distance Bridge, Hit-Stop, 2-Frame Pure White Flash + 4-Frame Tint, Front Impact Core + Squash/Knockback, and ±18px Staggered Damage Numbers + 3-Band Layered SFX). Use whenever AI-generated attacks feel floaty, weak, or like hitting air."
+license: "MIT"
 ---
 
 # 5-Layer Combat Hit Feel Contract
@@ -19,3 +20,11 @@ When you ask an AI to "add hit feel", it usually flashes the target weakly and r
 - [ ] Distance gap reaches `0px` (body or projectile) on the exact frame damage triggers.
 - [ ] Triggering a 3-hit combo displays 3 clearly legible, non-overlapping damage popups.
 - [ ] Toggling `Reduced Motion` or aborting mid-animation restores positions, tint, and time scale to `1.0`.
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/hit-feel](https://gameskill.dev/labs/hit-feel?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/combat-feel-card-ux-kit](https://gameskill.dev/pro/combat-feel-card-ux-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)

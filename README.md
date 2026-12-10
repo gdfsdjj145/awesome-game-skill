@@ -5,14 +5,16 @@
 <h1 align="center">Awesome Game Skill</h1>
 
 <p align="center">
-  <b>25 Live 60fps Game-Feel Labs & MIT Agent Skills (<code>SKILL.md</code>) for Claude Code, Cursor &amp; Codex</b><br>
-  <i>精选 AI 游戏开发 Agent Skill（SKILL.md）、60fps 手感对比实验台与 MCP 工具合集</i>
+  <b>28 Live 60fps &amp; 3D Game-Feel Labs &amp; 33 Free MIT Agent Skills (<code>SKILL.md</code>) for Claude Code, Cursor, Codex &amp; Antigravity</b><br>
+  <i>精选 AI 游戏开发 Agent Skill（SKILL.md）、60fps / 3D 手感对比实验台与 MCP 工具合集</i><br><br>
+  <a href="./README.md"><b>English</b></a> · <a href="./README.zh-CN.md"><b>简体中文</b></a> · <a href="https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>⚡ GameFeel 5-Line Interactive Debugger</b></a> · <a href="https://gameskill.dev/labs?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>🕹️ Play All 28 Live Labs</b></a>
 </p>
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="https://github.com/gdfsdjj145/awesome-game-skill/stargazers"><img src="https://img.shields.io/github/stars/gdfsdjj145/awesome-game-skill?style=flat&color=ffd23f" alt="stars"></a>
-  <a href="https://gameskill.dev/labs?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><img src="https://img.shields.io/badge/Live%20Labs-25%20Playable%2060fps-4ade80" alt="25 Live Labs"></a>
+  <a href="https://gameskill.dev/labs?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><img src="https://img.shields.io/badge/Live%20Labs-28%20Playable%2060fps-4ade80" alt="28 Live Labs"></a>
+  <a href="#33-个免费-mit-skill-与-28-个在线-60fps-实验台--33-free-mit-agent-skills--28-live-labs"><img src="https://img.shields.io/badge/Free%20Skills-33%20CLI%20Ready-10b981" alt="33 Free Skills"></a>
   <a href="https://gameskill.dev/pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><img src="https://img.shields.io/badge/Pro%20Packs-12%20Shipped-f8d147" alt="12 Pro Packs"></a>
   <a href="https://x.com/kajianAI"><img src="https://img.shields.io/badge/X-@kajianAI-000000?logo=x&logoColor=white" alt="Follow @kajianAI on X"></a>
   <a href="https://trustmrr.com/founder/kajianAI"><img src="https://img.shields.io/badge/Revenue-TrustMRR%20Verified-10b981" alt="TrustMRR Verified"></a>
@@ -54,11 +56,17 @@ Raw LLM code writes `if (isGrounded) jump()`, lets 10 enemies attack on the same
   </tr>
 </table>
 
-### 🚀 Install All 25 MIT Game-Feel Skills in 1 Command
+### 🚀 Install All 33 Free MIT Game-Feel Skills in 1 Command
 
 ```bash
-# Universal (Claude Code / Cursor / Codex / Antigravity)
+# Universal (Claude Code / Cursor / Codex / Windsurf / Gemini CLI / Antigravity)
 npx skills add gdfsdjj145/awesome-game-skill
+
+# Or pick individual skills / MIT web game kits
+npx skills add gdfsdjj145/awesome-game-skill --skill hit-feel
+npx skills add gdfsdjj145/awesome-game-skill --skill dodge-roll-iframes
+npx skills add gdfsdjj145/awesome-game-skill --skill coyote-time-jump-buffer
+npx skills add gdfsdjj145/awesome-game-skill --skill hit-juice
 ```
 
 Or paste one line directly into your AI coding agent chat (zero signup):
@@ -67,14 +75,61 @@ Or paste one line directly into your AI coding agent chat (zero signup):
 Read https://gameskill.dev/install.md and install the game-dev skill(s) for our current project.
 ```
 
-- 🎮 **25 Live 60fps Labs (`skills/`) + 126 Curated Community Entries**: Every lab skill is extracted from real Steam production (*Zhaoshi Wulin* / 《招式武林》) and verified in-browser before shipping.
-- 💎 **Need full runnable Godot 4 / Unity C# / Web source ZIPs + 84 commercial WAV SFX + 8 2D VFX shaders?** Unlock all **12 shipped [GameSkill Pro Packs](https://gameskill.dev/pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)** at **`$12.9/mo`**, **`$99/yr` (`$8.25/mo`, save 36%)**, or **`$149` Founder Lifetime** ([View Pricing](https://gameskill.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)).
+- 🎮 **33 Free CLI-Ready Skills (`skills/`: 28 Live 60fps/3D Labs + 3 MIT Web Game Kits + 2 Steam/Nano-Banana Guides) + 126 Curated Community Entries**: Every original skill is extracted from real Steam production (*Zhaoshi Wulin* / 《招式武林》) and verified in-browser before shipping.
+- 💎 **Need full runnable Godot 4 / Unity C# / Web source ZIPs + 89 mastered 44.1kHz WAVs + AI-BGM seamless loop CLI + 12 2D combat shaders (24 files)?** Unlock all **12 shipped [GameSkill Pro Packs](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)** at **50% OFF Founder Early-Bird**: **`$4.08/mo` (`$49/yr`)**, **`$6.9/mo`**, or **`$79` Founder Lifetime** (WeChat Pay & Card · [View Pricing](https://gameskill.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)).
 - 🐦 **Follow build-in-public 60fps demos**: **[@kajianAI on X](https://x.com/kajianAI)** · [Verified TrustMRR](https://trustmrr.com/founder/kajianAI) · [抖音 @Kajian AI](https://www.douyin.com/user/MS4wLjABAAAAvprPDEFPwS6EBWGZK2BcXw5i7Fid9PfNvxNFTeIFDtp4vRr7pAAUb6XUoz0nWCiO) · 姐妹仓库：[awesome-kimi-k3-game](https://github.com/gdfsdjj145/awesome-kimi-k3-game)
 - 🤖 **Machine-readable index**: [`data/skills.json`](data/skills.json) · [`gameskill.dev/llms.txt`](https://gameskill.dev/llms.txt)
 
+### 🎬 Live Visual Showcase — Free MIT Kits & Multi-Engine Pro Packs
+
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <a href="https://gameskill.dev/pro/hit-juice?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><img src="https://gameskill.dev/pro-media/hit-juice/preview-en.gif" alt="Hit Juice" width="100%" /></a><br />
+      <sub><b>🟢 FREE MIT KIT</b></sub><br /><a href="https://gameskill.dev/pro/hit-juice?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>Hit Juice</b></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://gameskill.dev/pro/screen-transition-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><img src="https://gameskill.dev/pro-media/screen-transition-kit/preview-en.gif" alt="Screen Transition Kit" width="100%" /></a><br />
+      <sub><b>🟢 FREE MIT KIT</b></sub><br /><a href="https://gameskill.dev/pro/screen-transition-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>Screen Transition Kit</b></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://gameskill.dev/pro/game-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><img src="https://gameskill.dev/pro-media/game-ui-kit/preview-en.gif" alt="Game UI Kit" width="100%" /></a><br />
+      <sub><b>🟢 FREE MIT KIT</b></sub><br /><a href="https://gameskill.dev/pro/game-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>Game UI Kit</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <a href="https://gameskill.dev/pro/combat-vfx-shader-pack?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><img src="https://gameskill.dev/pro-media/combat-vfx-shader-pack/preview-en.gif" alt="12-Shader 2D Combat VFX" width="100%" /></a><br />
+      <sub><b>⚡ PRO MULTI-ENGINE</b></sub><br /><a href="https://gameskill.dev/pro/combat-vfx-shader-pack?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>12-Shader 2D Combat VFX (Godot 4 + Unity)</b></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://gameskill.dev/pro/roguelike-deckbuilder-starter?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><img src="https://gameskill.dev/pro-media/roguelike-deckbuilder-starter/preview-en.gif" alt="Roguelike Deckbuilder Starter" width="100%" /></a><br />
+      <sub><b>⚡ PRO MULTI-ENGINE</b></sub><br /><a href="https://gameskill.dev/pro/roguelike-deckbuilder-starter?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>Roguelike Starter (Godot 4 + Web)</b></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://gameskill.dev/pro/combat-audio-pack?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><img src="https://gameskill.dev/pro-media/combat-audio-pack/preview-en.gif" alt="89-WAV Combat & Loop Audio" width="100%" /></a><br />
+      <sub><b>⚡ PRO MULTI-ENGINE</b></sub><br /><a href="https://gameskill.dev/pro/combat-audio-pack?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>89-WAV Combat &amp; AI-BGM Loop Pack</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <a href="https://gameskill.dev/pro/combat-feel-card-ux-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><img src="https://gameskill.dev/pro-media/combat-feel-card-ux-kit/preview-en.gif" alt="Combat Feel & Card UX Kit" width="100%" /></a><br />
+      <sub><b>⚡ PRO MULTI-ENGINE</b></sub><br /><a href="https://gameskill.dev/pro/combat-feel-card-ux-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>Combat Feel &amp; Card UX Kit</b></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://gameskill.dev/pro/roguelike-combat-boss-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><img src="https://gameskill.dev/pro-media/roguelike-combat-boss-kit/preview-en.gif" alt="Roguelike Combat & Boss Kit" width="100%" /></a><br />
+      <sub><b>⚡ PRO MULTI-ENGINE</b></sub><br /><a href="https://gameskill.dev/pro/roguelike-combat-boss-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>Roguelike Combat &amp; Boss Kit</b></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://gameskill.dev/pro/sprite-asset-pipeline?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><img src="https://gameskill.dev/pro-media/sprite-asset-pipeline/preview-en.gif" alt="Sprite Asset Pipeline" width="100%" /></a><br />
+      <sub><b>⚡ PRO MULTI-ENGINE</b></sub><br /><a href="https://gameskill.dev/pro/sprite-asset-pipeline?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>Sprite Asset Pipeline</b></a>
+    </td>
+  </tr>
+</table>
+
 ## 目录 / Contents
 
-- [25 个在线 60fps 交互实验台与开源 SKILL.md / 25 Live Interactive Labs (MIT SKILL.md)](#25-个在线-60fps-交互实验台与开源-skillmd--25-live-interactive-labs-mit-skillmd)（25）
+- [33 个免费 MIT Skill 与 28 个在线 60fps 实验台 / 33 Free MIT Agent Skills & 28 Live Labs](#33-个免费-mit-skill-与-28-个在线-60fps-实验台--33-free-mit-agent-skills--28-live-labs)（33）
 - [gameskill.dev 站内托管与路线图 / Hosted on gameskill.dev](#gameskilldev-站内托管与路线图--hosted-on-gameskilldev)
 - [gameskill.dev 官方技能包 / gameskill.dev Packs](#gameskilldev-官方技能包--gameskilldev-packs)（24）
 - [合集与插件 / Collections & Plugins](#合集与插件--collections--plugins)（27）
@@ -93,13 +148,16 @@ Read https://gameskill.dev/install.md and install the game-dev skill(s) for our 
 - [贡献指南 / Contributing](#贡献指南--contributing)
 - [许可证 / License](#许可证--license)
 
-## 25 个在线 60fps 交互实验台与开源 SKILL.md / 25 Live Interactive Labs (MIT SKILL.md)
+## 33 个免费 MIT Skill 与 28 个在线 60fps 实验台 / 33 Free MIT Agent Skills & 28 Live Labs
 
-先在浏览器里零登录亲手切换开关对比手感与数值差异，满意后直接在本仓库 [`skills/`](./skills) 目录读取对应 MIT 开源 `SKILL.md`，或运行 `npx skills add gdfsdjj145/awesome-game-skill` 一键安装。
+先在浏览器里零登录亲手切换开关对比手感与数值差异，满意后直接在本仓库 [`skills/`](./skills) 目录读取对应 MIT 开源 `SKILL.md`，或运行 `npx skills add gdfsdjj145/awesome-game-skill` 一键安装全部 **33 个免费 Skill**。
 
-| 期数 | 在线交互实验台 / Live 60fps Lab | 本仓库 MIT `SKILL.md` |
+| 期数 | 在线交互实验台 / Live 60fps & 3D Lab | 本仓库 MIT `SKILL.md` |
 |---|---|---|
-| EP32 🆕 | [Coyote Time & Jump Input Buffer 土狼时间与输入缓冲实验台（22% vs 100%）](https://gameskill.dev/labs/coyote-time-jump-buffer?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/coyote-time-jump-buffer/SKILL.md`](./skills/coyote-time-jump-buffer/SKILL.md) |
+| EP35 🆕 | [Dodge Roll I-Frames & Hurtbox 翻滚无敌帧与受击盒实验台（迎面穿巨剑 0 掉血）](https://gameskill.dev/labs/dodge-roll-iframes?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/dodge-roll-iframes/SKILL.md`](./skills/dodge-roll-iframes/SKILL.md) |
+| EP34 🆕 | [Enemy Leash Radius & Soft-Grace 残血怪仇恨拉脱红圈与软宽限实验台](https://gameskill.dev/labs/leash-aggro-reset?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/leash-aggro-reset/SKILL.md`](./skills/leash-aggro-reset/SKILL.md) |
+| EP33 🆕 | [3D View-Frustum Culling 开放世界 6 平面视锥剔除性能优化实验台](https://gameskill.dev/labs/frustum-culling?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/frustum-culling/SKILL.md`](./skills/frustum-culling/SKILL.md) |
+| EP32 | [Coyote Time & Jump Input Buffer 土狼时间与输入缓冲实验台（22% vs 100%）](https://gameskill.dev/labs/coyote-time-jump-buffer?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/coyote-time-jump-buffer/SKILL.md`](./skills/coyote-time-jump-buffer/SKILL.md) |
 | EP31 🆕 | [Tall-Grass Stealth Trigger Box 矮草丛潜行隐身与视野锥实验台](https://gameskill.dev/labs/stealth-grass-vision?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/stealth-grass-vision/SKILL.md`](./skills/stealth-grass-vision/SKILL.md) |
 | EP30 🆕 | [Attack Token Director 攻击令牌排队实验台（1.45s 蒸发 vs 师父 2 令牌 100% 可读）](https://gameskill.dev/labs/attack-token-queue?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/attack-token-queue/SKILL.md`](./skills/attack-token-queue/SKILL.md) |
 | EP29 🆕 | [Opening 3-Slot Blessing Buckets 肉鸽开局三选一分桶 + 新牌插队暗箱](https://gameskill.dev/labs/opening-blessing-buckets?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/opening-blessing-buckets/SKILL.md`](./skills/opening-blessing-buckets/SKILL.md) |
@@ -126,6 +184,9 @@ Read https://gameskill.dev/install.md and install the game-dev skill(s) for our 
 | EP06 | [AI 视频转游戏透明序列动画管线实验台](https://gameskill.dev/labs/video-to-sprite-animation?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/video-to-sprite-animation/SKILL.md`](./skills/video-to-sprite-animation/SKILL.md) |
 | NEW | [Nano Banana 3 透明序列帧转 2D 引擎动画契约（防飘脚锚点 + 预乘缩图 + Hit-Stop）](https://gameskill.dev/skills/nano-banana-3-sprite-sheet?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/nano-banana-3-sprite-sheet/SKILL.md`](./skills/nano-banana-3-sprite-sheet/SKILL.md) |
 | NEW | [2 个月 5.9 万行真 Steam 肉鸽卡牌架构复盘契约（40 牌 34 陷阱仿真 / 0.88ms 弹簧手牌 / 动态闪避音频）](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=readme&utm_campaign=roguelike-graduation) | [`skills/roguelike-deck-trap-audit/SKILL.md`](./skills/roguelike-deck-trap-audit/SKILL.md) |
+| MIT 🆕 | [Hit Juice 打击感完整 ES Module 套件（震屏 / 顿帧 / 闪白 / 飘字 + Demo）](https://gameskill.dev/pro/hit-juice?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/hit-juice/SKILL.md`](./skills/hit-juice/SKILL.md) |
+| MIT 🆕 | [Screen Transition Kit 7 种网页游戏转场特效套件（含 ES Module + Demo）](https://gameskill.dev/pro/screen-transition-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/screen-transition-kit/SKILL.md`](./skills/screen-transition-kit/SKILL.md) |
+| MIT 🆕 | [Game UI Kit 游戏 UI 套件（残血条 / 冷却按钮 / 魔法阵 / 烟花 + 3 套主题）](https://gameskill.dev/pro/game-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | [`skills/game-ui-kit/SKILL.md`](./skills/game-ui-kit/SKILL.md) |
 
 ## gameskill.dev 站内托管与路线图 / Hosted on gameskill.dev
 
@@ -163,18 +224,18 @@ gameskill.dev 现在把收录按做游戏的顺序分进 7 个模块，每个模
 | [程序化低模建筑 Procedural Low-Poly Buildings](https://gameskill.dev/zh/skills/procedural-lowpoly-building) 🆕 | 用代码搭风格化低模建筑：小型 ModelKit、建筑规格和校验器（地块限高、三角形预算、网格封闭朝外、部件有支撑、屋顶水平、剪影意图），渲染正侧顶和 3/4 视图并核对剪影（美术资产 · 进阶，实测 34/34） | 免费 / Free |
 | [网页音效合成 Web Audio SFX Synth](https://gameskill.dev/zh/skills/web-audio-sfx-synth) 🆕 | 不用任何音频文件，用 Web Audio API 代码生成 12 个游戏音效，配好首次点击解锁、带压缩和静音的总线、随机音高音量、声像、距离衰减和同音限流（音频 · 入门，实测 46/46） | 免费 / Free |
 | [一句话做游戏 One Sentence to Game](https://gameskill.dev/zh/skills/one-sentence-to-game) 🆕 | 适用于任何模型：一句话点子的首轮提示词模板、首轮检查清单、每轮只改一处的迭代流程和记录、复用规格模板，加一个无头 Chrome 检查器（控制台和网络错误、空白首帧、按键有无反应，输出 PASS/FAIL）；不承诺一次成功（引擎基础 · 入门，实测 26/26） | 免费 / Free |
-| [肉鸽构筑白标起步工程 Roguelike Deckbuilder Starter (Godot 4 + Web)](https://gameskill.dev/pro/roguelike-deckbuilder-starter?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | Godot 4 + Web HTML5 双端白标完整起步工程：开局三槽赐福、无交叉 DAG 地图、手牌扇形出牌、50% Boss 锁血、商店删牌、原子存档与 1,000 局平衡 CLI | Pro（$12.9/mo · $99/yr · $149 买断） |
-| [2D 战斗特效与着色器套装 2D Combat VFX & Shader Pack (Godot 4 + Unity)](https://gameskill.dev/pro/combat-vfx-shader-pack?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | 8 套 1:1 Godot 4 (`.gdshader`) 与 Unity HLSL (`.shader`) 生产级 2D 着色器：受击闪白、去黑边、全息卡光、剑气斩击弧、Boss 冲击波与 5 合 1 画风切换 | Pro（$12.9/mo · $99/yr · $149 买断） |
-| [84 条商用战斗与卡牌音效库 84-SFX Commercial Combat & Card Audio Pack](https://gameskill.dev/pro/combat-audio-pack?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | 84 条免版税商用 WAV 音效 + Godot 4 / Unity / WebAudio 三端控制器（支持音高抖动、限流与移动端解锁） | Pro（$12.9/mo · $99/yr · $149 买断） |
-| [肉鸽战斗与首领套件 Roguelike Combat & Boss Kit](https://gameskill.dev/pro/roguelike-combat-boss-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | Boss 半血硬锁血 + 阶段护盾、攻击令牌排队导演、防守分级怒气与蓄力确定性暴击（Godot 4 + Unity C# + TS） | Pro（$12.9/mo · $99/yr · $149 买断） |
-| [肉鸽开局赐福与跨幕叙事套件 Run & Narrative Kit](https://gameskill.dev/pro/roguelike-run-narrative-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | 3 槽开局赐福分桶、跨幕连锁问号事件、非说教自由试错引导与非线性丝血反杀暗箱 | Pro（$12.9/mo · $99/yr · $149 买断） |
-| [肉鸽 DAG 地图与数值平衡套件 Map & Balance Kit](https://gameskill.dev/pro/roguelike-map-balance-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | 7 轨无交叉平面 DAG 地图生成器、144 局双轴数值平衡压测 CLI 与营火双时间线博弈 | Pro（$12.9/mo · $99/yr · $149 买断） |
-| [2D 打击感与卡牌交互套件 Combat Feel & Card UX Kit](https://gameskill.dev/pro/combat-feel-card-ux-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | 5 层打击感引擎、0.3s 黄金翻卡仪式、无按钮手牌拖拽防抖与正反馈遗物顺序队列 | Pro（$12.9/mo · $99/yr · $149 买断） |
-| [肉鸽四大底层核心套件 Roguelike Core Systems Kit](https://gameskill.dev/pro/roguelike-core-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | 3 槽受控发牌与保底、FNV-1a 确定性节点防 SL、商店递增删牌曲线（`MIN_DECK=5`）与三层局外渐进解锁引擎 | Pro（$12.9/mo · $99/yr · $149 买断） |
-| [爆款剥离解谜套件 Peel-Match Puzzle Kit](https://gameskill.dev/pro/peel-match-puzzle-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | BFS 外露剥离引擎、DFS 100% 必可解求解器、盲点机器人调优脚本、64×64 离屏立体毛绒渲染与零资源 iOS 断音自愈 WebAudio | Pro（$12.9/mo · $99/yr · $149 买断） |
-| [AI 2D 美术与序列帧管线 Sprite Asset Pipeline](https://gameskill.dev/pro/sprite-asset-pipeline?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | FFmpeg 去绿幕溢色消除、0px 脚底锚点锁死排版、打击顿帧非线性重定时与 Phaser 3 / Godot 4 图集导出 | Pro（$12.9/mo · $99/yr · $149 买断） |
-| [抽卡 Gacha Kit](https://gameskill.dev/pro/gacha-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | 单抽、十连、SSR 开包、翻卡和全息卡，按稀有度分级演出 | Pro（$12.9/mo · $99/yr · $149 买断） |
-| [游戏打磨流程 Game Polish Workflow](https://gameskill.dev/pro/game-polish-workflow?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | 让 AI 真正把游戏改好的可复用流程：10 步打磨循环、28 条中英提示词、32 项排障与 37 项发布验收清单 | Pro（$12.9/mo · $99/yr · $149 买断） |
+| [肉鸽构筑白标起步工程 Roguelike Deckbuilder Starter (Godot 4 + Web)](https://gameskill.dev/pro/roguelike-deckbuilder-starter?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | Godot 4 + Web HTML5 双端白标完整起步工程：开局三槽赐福、无交叉 DAG 地图、手牌扇形出牌、50% Boss 锁血、商店删牌、原子存档与 1,000 局平衡 CLI | Pro 早鸟（$6.9/mo · $49/yr 折合 $4.08/mo · $79 买断） |
+| [2D 战斗特效与着色器套装 2D Combat VFX & Shader Pack (Godot 4 + Unity)](https://gameskill.dev/pro/combat-vfx-shader-pack?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | 12 套 1:1 Godot 4 (`.gdshader`) 与 Unity HLSL (`.shader`) 生产级 2D 着色器（24 份源码）：受击闪白、溶解灼烧、去黑边、全息卡光、剑气斩击弧、Boss 冲击波与 5 合 1 画风切换 | Pro 早鸟（$6.9/mo · $49/yr 折合 $4.08/mo · $79 买断） |
+| [89 条商用战斗与 AI-BGM 循环音效库 89-WAV Commercial Combat & Loop Audio Pack](https://gameskill.dev/pro/combat-audio-pack?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | 89 条 44.1kHz 免版税商用 WAV 实文件 + Suno/Udio 无缝循环母带 CLI + Godot 4 / Unity / WebAudio 三端控制器 | Pro 早鸟（$6.9/mo · $49/yr 折合 $4.08/mo · $79 买断） |
+| [肉鸽战斗与首领套件 Roguelike Combat & Boss Kit](https://gameskill.dev/pro/roguelike-combat-boss-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | Boss 半血硬锁血 + 阶段护盾、攻击令牌排队导演、防守分级怒气与蓄力确定性暴击（Godot 4 + Unity C# + TS） | Pro 早鸟（$6.9/mo · $49/yr 折合 $4.08/mo · $79 买断） |
+| [肉鸽开局赐福与跨幕叙事套件 Run & Narrative Kit](https://gameskill.dev/pro/roguelike-run-narrative-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | 3 槽开局赐福分桶、跨幕连锁问号事件、非说教自由试错引导与非线性丝血反杀暗箱 | Pro 早鸟（$6.9/mo · $49/yr 折合 $4.08/mo · $79 买断） |
+| [肉鸽 DAG 地图与数值平衡套件 Map & Balance Kit](https://gameskill.dev/pro/roguelike-map-balance-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | 7 轨无交叉平面 DAG 地图生成器、144 局双轴数值平衡压测 CLI 与营火双时间线博弈 | Pro 早鸟（$6.9/mo · $49/yr 折合 $4.08/mo · $79 买断） |
+| [2D 打击感与卡牌交互套件 Combat Feel & Card UX Kit](https://gameskill.dev/pro/combat-feel-card-ux-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 🆕 | 5 层打击感引擎、0.3s 黄金翻卡仪式、无按钮手牌拖拽防抖与正反馈遗物顺序队列 | Pro 早鸟（$6.9/mo · $49/yr 折合 $4.08/mo · $79 买断） |
+| [肉鸽四大底层核心套件 Roguelike Core Systems Kit](https://gameskill.dev/pro/roguelike-core-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | 3 槽受控发牌与保底、FNV-1a 确定性节点防 SL、商店递增删牌曲线（`MIN_DECK=5`）与三层局外渐进解锁引擎 | Pro 早鸟（$6.9/mo · $49/yr 折合 $4.08/mo · $79 买断） |
+| [爆款剥离解谜套件 Peel-Match Puzzle Kit](https://gameskill.dev/pro/peel-match-puzzle-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | BFS 外露剥离引擎、DFS 100% 必可解求解器、盲点机器人调优脚本、64×64 离屏立体毛绒渲染与零资源 iOS 断音自愈 WebAudio | Pro 早鸟（$6.9/mo · $49/yr 折合 $4.08/mo · $79 买断） |
+| [AI 2D 美术与序列帧管线 Sprite Asset Pipeline](https://gameskill.dev/pro/sprite-asset-pipeline?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | FFmpeg 去绿幕溢色消除、0px 脚底锚点锁死排版、打击顿帧非线性重定时与 Phaser 3 / Godot 4 图集导出 | Pro 早鸟（$6.9/mo · $49/yr 折合 $4.08/mo · $79 买断） |
+| [抽卡 Gacha Kit](https://gameskill.dev/pro/gacha-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | 单抽、十连、SSR 开包、翻卡和全息卡，按稀有度分级演出 | Pro 早鸟（$6.9/mo · $49/yr 折合 $4.08/mo · $79 买断） |
+| [游戏打磨流程 Game Polish Workflow](https://gameskill.dev/pro/game-polish-workflow?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) | 让 AI 真正把游戏改好的可复用流程：10 步打磨循环、28 条中英提示词、32 项排障与 37 项发布验收清单 | Pro 早鸟（$6.9/mo · $49/yr 折合 $4.08/mo · $79 买断） |
 
 <p align="center">
   <a href="https://gameskill.dev/pro/hit-juice"><img src="assets/hit-juice.png" width="30%" alt="Hit Juice"></a>

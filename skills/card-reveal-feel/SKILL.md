@@ -1,6 +1,7 @@
 ---
-name: card-reveal-ritual
-description: Implement rarity-tiered card reveal motion and audio for deckbuilders and gacha games — 0ms instant flip for Common cards and a crisp 0.30s anticipation shake + golden light leak + rising pitch sweep + 3D flip burst for Gold Rare/UR cards. Never use flat 0ms reveals for rares or 5-second unskippable cutscenes.
+name: card-reveal-feel
+description: "Implement rarity-tiered card reveal motion and audio for deckbuilders and gacha games — 0ms instant flip for Common cards and a crisp 0.30s anticipation shake + golden light leak + rising pitch sweep + 3D flip burst for Gold Rare/UR cards. Never use flat 0ms reveals for rares or 5-second unskippable cutscenes."
+license: "MIT"
 ---
 
 # Rarity-Tiered Card Reveal Ritual (0.30s Anticipation Rule)
@@ -28,3 +29,11 @@ Keep the card artwork 100% untouched; create the entire emotional lift via timin
 ## 3. Anti-Fatigue & Accessibility Red Lines
 - Total high-rarity reveal from click to interactive state must stay within **`0.8s–1.2s`** (ban >2s unskippable black-screen cutscenes).
 - Respect a `Reduced Motion` toggle: keep golden border glow and audio chimes while disabling shake and full-screen flash.
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/card-reveal-feel](https://gameskill.dev/labs/card-reveal-feel?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/gacha-kit](https://gameskill.dev/pro/gacha-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)

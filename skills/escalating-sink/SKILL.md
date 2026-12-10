@@ -1,6 +1,7 @@
 ---
-name: escalating-shop-sink
-description: Design an Escalating Shop Sink for card removal / deck thinning in roguelike deckbuilders (15 -> 20 -> 25 -> 30 escalating price ladder, once-per-shop cap, hard MIN_DECK=5 floor, and intentional price crossover above Rare Relics on purge #3). Use when building shops, economy sinks, or curing deck bloat without enabling 5-card infinite loops.
+name: escalating-sink
+description: "Design an Escalating Shop Sink for card removal / deck thinning in roguelike deckbuilders (15 -> 20 -> 25 -> 30 escalating price ladder, once-per-shop cap, hard MIN_DECK=5 floor, and intentional price crossover above Rare Relics on purge #3). Use when building shops, economy sinks, or curing deck bloat without enabling 5-card infinite loops."
+license: "MIT"
 ---
 
 # Escalating Shop Sink Contract (Deck Removal Economy)
@@ -33,3 +34,11 @@ The proven solution is an **Escalating Subtraction Sink** — removal that feels
 - [ ] When `deck.length === MIN_DECK`, removal is disabled with a clear UI reason.
 - [ ] On purge #3, removal price strictly exceeds the shop's Rare Relic benchmark price.
 - [ ] Simulated 3-extreme check confirms key-card draw rate rises from ~13% (bloat) into the 30%–55% healthy zone without allowing sub-5-card loops.
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/escalating-sink](https://gameskill.dev/labs/escalating-sink?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/roguelike-core-kit](https://gameskill.dev/pro/roguelike-core-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)

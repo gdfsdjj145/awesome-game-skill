@@ -1,6 +1,7 @@
 ---
-name: roguelike-balance-pacing
-description: Tune roguelike difficulty curves without breaking weak archetypes using 4 rules: 100+ seeded headless baseline simulations first, ban global +ATK reverse pressure, tune normal-fight PACING_HP multipliers (1.0 -> 1.1 -> 1.3), and isolate scope by locking elites, bosses, and economy.
+name: balance-lab
+description: "Tune roguelike difficulty curves without breaking weak archetypes using 4 rules: 100+ seeded headless baseline simulations first, ban global +ATK reverse pressure, tune normal-fight PACING_HP multipliers (1.0 -> 1.1 -> 1.3), and isolate scope by locking elites, bosses, and economy."
+license: "MIT"
 ---
 
 # 4-Rule Roguelike Numerical Balance Protocol
@@ -24,3 +25,11 @@ Never tune mid/late-game difficulty by guessing or adding global `+1 ATK` to ene
 
 ## 4. Delivery Evidence
 - Deliver a same-seed comparison table (Baseline vs Candidate A/B) plus automated unit tests covering tier boundaries, locked elite/boss values, and save compatibility.
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/balance-lab](https://gameskill.dev/labs/balance-lab?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/roguelike-map-balance-kit](https://gameskill.dev/pro/roguelike-map-balance-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)

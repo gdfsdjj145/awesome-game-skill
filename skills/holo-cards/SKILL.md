@@ -1,6 +1,7 @@
 ---
-name: sar-holo-card-shader
-description: Upgrade any existing 2D game card artwork into a 3D tilting SAR holographic foil card purely via code (3-mask preprocessing + 8-layer metallic edge thickness + soft-light dark-zone rainbow diffraction + Sobel ink emboss + sweep-synced 4-point star flares). Never redraw original card art with generative AI.
+name: holo-cards
+description: "Upgrade any existing 2D game card artwork into a 3D tilting SAR holographic foil card purely via code (3-mask preprocessing + 8-layer metallic edge thickness + soft-light dark-zone rainbow diffraction + Sobel ink emboss + sweep-synced 4-point star flares). Never redraw original card art with generative AI."
+license: "MIT"
 ---
 
 # Code-Driven SAR Holographic Foil Card Shader
@@ -23,3 +24,11 @@ Compute three masks once per card artwork:
 - **Dark zone**: Fine base pattern (sunburst / silk wave / cosmos) + micro-grating + two counter-moving rainbow diffraction layers blended with **`soft-light`** (ban `color-dodge`, which scorches faces and dark areas into neon sludge).
 - **Full card**: Diagonal specular sweep band + pointer-tracking soft spotlight.
 - **Star flares & particles**: 4-point cross flares at highlight anchors peak as the sweep passes; add slow background + foreground drifting particles in the card's accent hue.
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/holo-cards](https://gameskill.dev/labs/holo-cards?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/combat-feel-card-ux-kit](https://gameskill.dev/pro/combat-feel-card-ux-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)

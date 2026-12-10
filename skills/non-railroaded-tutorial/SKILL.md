@@ -1,6 +1,7 @@
 ---
 name: non-railroaded-tutorial
-description: Replace frustrating grey-screen forced-click tutorials with a 3-layer free-trial onboarding architecture (tutorial.gd): full input freedom over a real deck (lock only the 4-card opening hand, keep allowed() open and provision() empty so later turns draw from a real 8-card deck), causal effect verification (advances on demonstrated effects like enemy_hit.blocked > other_shield rather than raw button clicks), and a 1 HP sparring safety floor (training_sparring = true) paired with a live single-step deficit scanner (target(t)). Use in roguelike deckbuilders, strategy, or action games where players hate forced tutorial rails.
+description: "Replace frustrating grey-screen forced-click tutorials with a 3-layer free-trial onboarding architecture (tutorial.gd): full input freedom over a real deck (lock only the 4-card opening hand, keep allowed() open and provision() empty so later turns draw from a real 8-card deck), causal effect verification (advances on demonstrated effects like enemy_hit.blocked > other_shield rather than raw button clicks), and a 1 HP sparring safety floor (training_sparring = true) paired with a live single-step deficit scanner (target(t)). Use in roguelike deckbuilders, strategy, or action games where players hate forced tutorial rails."
+license: "MIT"
 ---
 
 # Non-Railroaded Free-Trial Tutorial Contract (`tutorial.gd`)
@@ -31,3 +32,11 @@ Good tutorials never strap players to rails — **they put a safety net undernea
 - [ ] Blocking incoming damage beyond ordinary shield (`enemy_hit.blocked > other_shield`) evaluates `bell_credit === true`.
 - [ ] Taking lethal damage while `training_sparring === true` clamps HP cleanly at `1 HP` instead of triggering Game Over.
 - [ ] `target(t)` emits strictly one contextual hint at any state with zero blocking full-screen modals.
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/non-railroaded-tutorial](https://gameskill.dev/labs/non-railroaded-tutorial?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/roguelike-run-narrative-kit](https://gameskill.dev/pro/roguelike-run-narrative-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)

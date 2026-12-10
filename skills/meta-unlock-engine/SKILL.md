@@ -1,6 +1,7 @@
 ---
-name: progressive-meta-unlock-engine
-description: Build a 3-layer Progressive Meta-Unlock Engine for roguelikes (40+30 Starter/Exploration Relic Split with Zero Base-Stat Inflation, Dual-Track XP Pity + Mastery Shortcut Unlocking, and ×3.5 Fresh Spotlight Weighting for the next 2 runs). Use when designing roguelike meta-progression that hooks players with new builds instead of stat grinds.
+name: meta-unlock-engine
+description: "Build a 3-layer Progressive Meta-Unlock Engine for roguelikes (40+30 Starter/Exploration Relic Split with Zero Base-Stat Inflation, Dual-Track XP Pity + Mastery Shortcut Unlocking, and ×3.5 Fresh Spotlight Weighting for the next 2 runs). Use when designing roguelike meta-progression that hooks players with new builds instead of stat grinds."
+license: "MIT"
 ---
 
 # 3-Layer Progressive Meta-Unlock Engine
@@ -28,3 +29,11 @@ Never dump all 70+ relics and complex build cards on Run 1 — newcomers drown i
 - [ ] Losing a run still awards Journey XP and unlocks Tier 1 once XP reaches `100`.
 - [ ] Completing a Mastery Shortcut unlocks its Scroll immediately even when Journey XP is below threshold.
 - [ ] Across 50 simulated post-unlock runs, newly unlocked items appear at `>= 2.5×` baseline rate during Spotlight runs and return strictly to `1.0×` after 2 runs.
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/meta-unlock-engine](https://gameskill.dev/labs/meta-unlock-engine?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/roguelike-core-kit](https://gameskill.dev/pro/roguelike-core-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)

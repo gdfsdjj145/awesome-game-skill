@@ -1,6 +1,7 @@
 ---
 name: nano-banana-3-sprite-sheet
-description: Turn Nano Banana 3 native transparent sprite sheets and 20-layer game art outputs into production-ready, jitter-free 2D game animations for Phaser 3, Godot 4, Unity, and HTML5 Canvas. Solves the 4 bugs that still break AI transparent sprites in real engines — floating-foot bounding-box jitter (foot-root baseline pivot locking), dark downscale edge halos (premultiplied-alpha resize), sluggish flat-FPS playback (non-linear frame timing + 100–140ms hit-stop), and cell bleed/scale drift — with copy-paste prompts, JSON atlas contracts, and automated audit scripts.
+description: "Turn Nano Banana 3 native transparent sprite sheets and 20-layer game art outputs into production-ready, jitter-free 2D game animations for Phaser 3, Godot 4, Unity, and HTML5 Canvas. Solves the 4 bugs that still break AI transparent sprites in real engines — floating-foot bounding-box jitter (foot-root baseline pivot locking), dark downscale edge halos (premultiplied-alpha resize), sluggish flat-FPS playback (non-linear frame timing + 100–140ms hit-stop), and cell bleed/scale drift — with copy-paste prompts, JSON atlas contracts, and automated audit scripts."
+license: "MIT"
 ---
 
 # Nano Banana 3 to Engine-Ready 2D Game Sprite Sheet

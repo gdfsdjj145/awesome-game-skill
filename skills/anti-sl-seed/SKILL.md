@@ -1,6 +1,7 @@
 ---
-name: deterministic-seed-anti-sl
-description: Implement Deterministic Seed Anti-Save-Scumming for roguelikes and single-player strategy games — lock gambling, card rewards, and shop rerolls to hash(runSeed, nodeId) at room entry while intentionally preserving a combat retry seam ("prevent farming, forgive misclicks"). Use when designing save persistence, seeded RNG streams, or event outcomes.
+name: anti-sl-seed
+description: "Implement Deterministic Seed Anti-Save-Scumming for roguelikes and single-player strategy games — lock gambling, card rewards, and shop rerolls to hash(runSeed, nodeId) at room entry while intentionally preserving a combat retry seam (\\\"prevent farming, forgive misclicks\\\"). Use when designing save persistence, seeded RNG streams, or event outcomes."
+license: "MIT"
 ---
 
 # Deterministic Seed & The Anti-SL Seam
@@ -27,3 +28,11 @@ Do not let single-player roguelike players Alt+F4 to reroll gambling events, che
 - [ ] Moving to the next room (`nodeId + 1`) produces an independent outcome without affecting prior nodes.
 - [ ] Shop rerolls persist their new state immediately after spending gold so reload cannot refund and re-roll.
 - [ ] Reloading mid-combat restarts the encounter cleanly at Turn 1 using the exact same deterministic draw order.
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/anti-sl-seed](https://gameskill.dev/labs/anti-sl-seed?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/roguelike-core-kit](https://gameskill.dev/pro/roguelike-core-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)

@@ -1,6 +1,7 @@
 ---
 name: attack-token-queue
-description: Implement the AAA Attack Token System (Crowd Combat Director) used in Sifu, Batman Arkham, and Ghost of Tsushima so 10 surrounded enemies feel tense and menacing without dogpiling or stun-locking the player in 1 second. Covers central token budgets, global telegraph stagger, outer-ring orbit slots, anti-starvation priority scoring, and instant token release on parry/stagger.
+description: "Implement the AAA Attack Token System (Crowd Combat Director) used in Sifu, Batman Arkham, and Ghost of Tsushima so 10 surrounded enemies feel tense and menacing without dogpiling or stun-locking the player in 1 second. Covers central token budgets, global telegraph stagger, outer-ring orbit slots, anti-starvation priority scoring, and instant token release on parry/stagger."
+license: "MIT"
 ---
 
 # Attack Token System — Multi-Enemy Crowd Combat Director (EP30)
@@ -27,3 +28,11 @@ When an AI agent writes melee enemy AI naively (`if (dist < range && cd <= 0) at
 - [ ] Zero overlapping unavoidable hits (`unfairOverlapHits === 0`) under `staggerMs >= 340ms`.
 - [ ] Parrying an attacker immediately frees its token and puts the enemy into `staggered`.
 - [ ] Switching to `free-for-all` mode clearly demonstrates why uncoordinated crowds melt players in `< 2.5s`.
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/attack-token-queue](https://gameskill.dev/labs/attack-token-queue?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/roguelike-combat-boss-kit](https://gameskill.dev/pro/roguelike-combat-boss-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)

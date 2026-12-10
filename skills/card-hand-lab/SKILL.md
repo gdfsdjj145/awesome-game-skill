@@ -1,6 +1,7 @@
 ---
-name: buttonless-card-hand-ux
-description: Build jitter-free, buttonless 2D card hand interactions (4-layer contract + 3-step UI subtraction): zero neighbor displacement on hover, zero blocking hover tooltips, disjoint hover strips, and drag-past-threshold casting with safe cancel zones. Use whenever AI-built card hands jitter, push neighbors, or clutter the screen with confirm buttons.
+name: card-hand-lab
+description: "Build jitter-free, buttonless 2D card hand interactions (4-layer contract + 3-step UI subtraction): zero neighbor displacement on hover, zero blocking hover tooltips, disjoint hover strips, and drag-past-threshold casting with safe cancel zones. Use whenever AI-built card hands jitter, push neighbors, or clutter the screen with confirm buttons."
+license: "MIT"
 ---
 
 # 4-Layer Buttonless Card Hand & UI Subtraction Contract
@@ -24,3 +25,11 @@ AI-generated card hands almost always push neighboring cards sideways on hover, 
 4. **Layer 04 — Threshold Drag Cast & Safe Cancel**
    - Hover/click only inspects; **dragging upward past `PLAY_LINE_Y` and releasing** casts immediately (drawing a bezier aim arc for targeted cards) with zero Confirm button.
    - Short drag, diagonal fumble, dragging back down, leaving window, or pressing `Esc` cleanly cancels with zero accidental casts.
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/card-hand-lab](https://gameskill.dev/labs/card-hand-lab?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/combat-feel-card-ux-kit](https://gameskill.dev/pro/combat-feel-card-ux-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)

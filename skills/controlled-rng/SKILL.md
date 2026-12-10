@@ -1,6 +1,7 @@
 ---
-name: controlled-rng-dealer
-description: Implement a 3-slot Controlled RNG reward dealer for roguelike deckbuilders and loot games (Synergy slot + Wild slot + Pity/Rarity slot) with display shuffle, elite floor guarantees, and 1000-roll distribution checks. Use when designing card rewards, shop offers, or roguelike draft pools that feel lucky without hard-locking builds.
+name: controlled-rng
+description: "Implement a 3-slot Controlled RNG reward dealer for roguelike deckbuilders and loot games (Synergy slot + Wild slot + Pity/Rarity slot) with display shuffle, elite floor guarantees, and 1000-roll distribution checks. Use when designing card rewards, shop offers, or roguelike draft pools that feel lucky without hard-locking builds."
+license: "MIT"
 ---
 
 # Controlled RNG 3-Slot Reward Dealer
@@ -51,3 +52,11 @@ When rolling a 3-card reward pack from the run's unlocked pool:
 - [ ] **Pity reset**: `rareMisses` strictly increments on non-rare packs and resets to 0 immediately when a rare is offered.
 - [ ] **Elite floor**: Across 500 elite rolls, Slot 3 never outputs a `common` card when `uncommon`/`rare` cards exist.
 - [ ] **Position entropy**: Across 1,000 packs, rare cards appear roughly ~33% in index 0, ~33% in index 1, ~33% in index 2.
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/controlled-rng](https://gameskill.dev/labs/controlled-rng?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/roguelike-core-kit](https://gameskill.dev/pro/roguelike-core-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)

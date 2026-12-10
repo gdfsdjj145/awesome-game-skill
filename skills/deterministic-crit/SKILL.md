@@ -1,6 +1,7 @@
 ---
 name: deterministic-crit
-description: Replace frustrating RNG crit dice (where 50% crit rate still suffers a 5-miss dry streak in 55.2% of 50-swing runs) with a 3-formula deterministic charge-stage crit architecture: flat stage damage scaling (damage = 5 + stages * 4, +5 upgraded), a dual-channel guaranteed crit gate (crit_ready = (cards >= 2) || (stages >= 3)), and an independent 1.5x final multiplier (17 * 1.5 = 25) accelerated by a 0-AP tempo card that charges 2 held cards at once. Use in roguelike deckbuilders, tactical RPGs, or action games where finishers should reward calculation instead of coin-flip luck.
+description: "Replace frustrating RNG crit dice (where 50% crit rate still suffers a 5-miss dry streak in 55.2% of 50-swing runs) with a 3-formula deterministic charge-stage crit architecture: flat stage damage scaling (damage = 5 + stages * 4, +5 upgraded), a dual-channel guaranteed crit gate (crit_ready = (cards >= 2) || (stages >= 3)), and an independent 1.5x final multiplier (17 * 1.5 = 25) accelerated by a 0-AP tempo card that charges 2 held cards at once. Use in roguelike deckbuilders, tactical RPGs, or action games where finishers should reward calculation instead of coin-flip luck."
+license: "MIT"
 ---
 
 # Deterministic Crit & Charge-Stage Finisher Contract
@@ -33,3 +34,11 @@ Replace coin-flip crit anxiety with **player-controlled, 100% deterministic crit
 - [ ] `crit_ready` triggers `true` when `(chargedCards >= 2)` OR `(totalStages >= 3)` with zero random variance.
 - [ ] 3-stage finisher outputs exactly `25` (`floor(17 * 1.5)`) unupgraded and `30` (`floor(20 * 1.5)`) upgraded.
 - [ ] 0-AP tempo accelerator increments 2 held cards by `+1` stage each (respecting per-card stage cap) without spending action points.
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/deterministic-crit](https://gameskill.dev/labs/deterministic-crit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/roguelike-combat-boss-kit](https://gameskill.dev/pro/roguelike-combat-boss-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)

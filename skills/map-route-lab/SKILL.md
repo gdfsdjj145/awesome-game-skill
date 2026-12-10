@@ -1,6 +1,7 @@
 ---
-name: roguelike-map-topology
-description: Build a 4-layer Roguelike Map Generator that eliminates fake choices (0% row-1 start merging, 7-lane cross-region planar walks with zero edge crossings, >=55% two-exit branching rate, and mandatory safe bypass paths before every Elite node).
+name: map-route-lab
+description: "Build a 4-layer Roguelike Map Generator that eliminates fake choices (0% row-1 start merging, 7-lane cross-region planar walks with zero edge crossings, >=55% two-exit branching rate, and mandatory safe bypass paths before every Elite node)."
+license: "MIT"
 ---
 
 # 4-Layer Roguelike Map Generator (Real Choices, Not Linear Corridors)
@@ -26,3 +27,11 @@ Naive random map generators create 4 start nodes that immediately merge on row 1
 
 ## Verification Checklist
 - Run 1,000 seeded map generations and assert: `row1_merge == 0`, `crossings == 0`, `two_exit_rate >= 0.55`, `elite_without_bypass == 0`.
+
+---
+
+## Interactive 60fps / 3D Sandbox & Multi-Engine Production Source
+
+- **Play & Tune This Mechanic Live in Browser (Free, No Login)**: [https://gameskill.dev/labs/map-route-lab](https://gameskill.dev/labs/map-route-lab?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Flagship GameFeel Debugger (5 Stiff-to-Crisp Live Comparisons)**: [https://gameskill.dev/game-feel-skill](https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
+- **Runnable Godot 4 + Unity C#/HLSL + Web TS Production Pack**: [https://gameskill.dev/pro/roguelike-map-balance-kit](https://gameskill.dev/pro/roguelike-map-balance-kit?utm_source=github&utm_medium=skill_md&utm_campaign=awesome-game-skill)
