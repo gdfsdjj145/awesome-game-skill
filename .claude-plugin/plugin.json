@@ -1,0 +1,22 @@
+{
+  "name": "awesome-game-skill",
+  "version": "1.1.0",
+  "description": "33 MIT game-feel, 3D combat, and roguelike Agent Skills (SKILL.md + zero-dependency ES module kits) paired with 28 live 60fps browser sandboxes for Godot 4, Unity, and Web/TypeScript.",
+  "author": {
+    "name": "Kajian AI",
+    "url": "https://github.com/gdfsdjj145"
+  },
+  "homepage": "https://gameskill.dev/game-feel-skill",
+  "repository": "https://github.com/gdfsdjj145/awesome-game-skill",
+  "license": "MIT",
+  "keywords": [
+    "gamedev",
+    "game-feel",
+    "godot",
+    "unity",
+    "roguelike",
+    "agent-skills",
+    "claude-code"
+  ],
+  "skills": "./skills"
+}

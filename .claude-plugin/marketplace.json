@@ -1,0 +1,27 @@
+{
+  "name": "gameskill-marketplace",
+  "owner": {
+    "name": "Kajian AI",
+    "url": "https://github.com/gdfsdjj145"
+  },
+  "metadata": {
+    "description": "33 MIT game-feel, 3D combat, and roguelike Agent Skills with live 60fps browser sandboxes (gameskill.dev).",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "awesome-game-skill",
+      "source": "./",
+      "description": "33 MIT game-feel, 3D combat, and roguelike Agent Skills (hit-stop, dodge-roll i-frames, coyote time, attack token queues, 3D frustum culling, controlled RNG, plus 3 MIT web game kits).",
+      "version": "1.1.0",
+      "category": "development",
+      "keywords": [
+        "gamedev",
+        "game-feel",
+        "godot",
+        "unity",
+        "roguelike"
+      ]
+    }
+  ]
+}
