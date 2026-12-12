@@ -10,6 +10,7 @@
 [![60fps 在线实验台](https://img.shields.io/badge/60fps_&_3D_交互实验台-28-f59e0b?style=flat-square)](https://gameskill.dev/zh/labs?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)
 [![支持引擎](https://img.shields.io/badge/支持引擎-Godot_4_%7C_Unity_C%23_%7C_Web_TS-6366f1?style=flat-square)](https://gameskill.dev/zh/game-feel-skill?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)
 [![MIT 协议](https://img.shields.io/badge/开源协议-MIT-22c55e?style=flat-square)](./LICENSE)
+[![HOL Guard](https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3Dgdfsdjj145%252Fawesome-game-skill%26metric%3Drelease)](https://hol.org/registry/plugins/gdfsdjj145%2Fawesome-game-skill?utm_source=hol_marketplace&utm_medium=plugins_badge&utm_campaign=plugins&utm_content=gdfsdjj145%2Fawesome-game-skill)
 
 </div>
 

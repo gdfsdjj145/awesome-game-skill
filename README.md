@@ -17,6 +17,7 @@
   <a href="#33-个免费-mit-skill-与-28-个在线-60fps-实验台--33-free-mit-agent-skills--28-live-labs"><img src="https://img.shields.io/badge/Free%20Skills-33%20CLI%20Ready-10b981" alt="33 Free Skills"></a>
   <a href="https://gameskill.dev/pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><img src="https://img.shields.io/badge/Pro%20Packs-12%20Shipped-f8d147" alt="12 Pro Packs"></a>
   <a href="https://x.com/kajianAI"><img src="https://img.shields.io/badge/X-@kajianAI-000000?logo=x&logoColor=white" alt="Follow @kajianAI on X"></a>
+  <a href="https://hol.org/registry/plugins/gdfsdjj145%2Fawesome-game-skill?utm_source=hol_marketplace&utm_medium=plugins_badge&utm_campaign=plugins&utm_content=gdfsdjj145%2Fawesome-game-skill"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3Dgdfsdjj145%252Fawesome-game-skill%26metric%3Drelease" alt="HOL Guard"></a>
   <a href="https://trustmrr.com/founder/kajianAI"><img src="https://img.shields.io/badge/Revenue-TrustMRR%20Verified-10b981" alt="TrustMRR Verified"></a>
   <a href="https://www.douyin.com/user/MS4wLjABAAAAvprPDEFPwS6EBWGZK2BcXw5i7Fid9PfNvxNFTeIFDtp4vRr7pAAUb6XUoz0nWCiO"><img src="https://img.shields.io/badge/抖音-@Kajian%20AI-111827" alt="抖音 @Kajian AI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg" alt="License: CC0-1.0"></a>
