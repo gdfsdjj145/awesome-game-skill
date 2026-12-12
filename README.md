@@ -60,6 +60,8 @@ Raw LLM code writes `if (isGrounded) jump()`, lets 10 enemies attack on the same
 
 ```bash
 # Universal (Claude Code / Cursor / Codex / Windsurf / Gemini CLI / Antigravity)
+
+[![HOL Guard](https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3Dgdfsdjj145%252Fawesome-game-skill%26metric%3Drelease)](https://hol.org/registry/plugins/gdfsdjj145%2Fawesome-game-skill?utm_source=hol_marketplace&utm_medium=plugins_badge&utm_campaign=plugins&utm_content=gdfsdjj145%2Fawesome-game-skill&ref=plugin-author-16cf633d)
 npx skills add gdfsdjj145/awesome-game-skill
 
 # Or pick individual skills / MIT web game kits
