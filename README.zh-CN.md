@@ -4,7 +4,7 @@
 
 **告别 AI 写游戏“像砍空气、像 PPT”——给 Claude Code、Codex、Cursor、Antigravity 装上真正的 60fps / 3A 游戏手感。**
 
-[**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**⚡ GameFeel 旗舰 5 痛点实时对比台**](https://gameskill.dev/zh/game-feel-skill?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) · [**🕹️ 免费在线试玩 28 个实验台**](https://gameskill.dev/zh/labs?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)
+[**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**🧠 GameBrain 60（60 条 3A 法则 + 仓库体检）**](https://gameskill.dev/zh/) · [**✨ GameStyle 三端真 Shader**](https://gameskill.dev/zh/styles) · [**🕹️ 免费试玩 28 个 60fps 实验台**](https://gameskill.dev/zh/labs) · [**🔌 游戏引擎 MCP 横评**](https://gameskill.dev/zh/mcp)
 
 [![免费 Skills](https://img.shields.io/badge/免费开源_Skills-33-10b981?style=flat-square)](#仓库内全部-31-个免费-skill-一览)
 [![60fps 在线实验台](https://img.shields.io/badge/60fps_&_3D_交互实验台-28-f59e0b?style=flat-square)](https://gameskill.dev/zh/labs?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)
@@ -13,6 +13,14 @@
 [![HOL Guard](https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3Dgdfsdjj145%252Fawesome-game-skill%26metric%3Drelease)](https://hol.org/registry/plugins/gdfsdjj145%2Fawesome-game-skill?utm_source=hol_marketplace&utm_medium=plugins_badge&utm_campaign=plugins&utm_content=gdfsdjj145%2Fawesome-game-skill)
 
 </div>
+
+---
+
+## 🧠 全新双旗舰：GameBrain 60 工程大脑 & GameStyle 三端真 Shader
+
+- **[GameBrain 60 — 60 条 3A 隐形游戏设计工程级 Agent Skill](https://gameskill.dev/zh/)**：5 册按品类渐进加载的工程宝典（涵盖 110ms 土狼时间、6px 边角修正、顿帧震屏、攻击令牌队列、射击延迟回溯、保底曲线、经济回收与 AI 导演）+ **零依赖 0–100 分仓库体检脚本 `audit-game.mjs`**（支持 Godot 4 / Unity C# / Web TS）。
+- **[GameStyle Studio — 多引擎画风 Shader Skills](https://gameskill.dev/zh/styles)**：每套直接交付可运行的 **WebGL2 `.glsl` + Godot 4 `.gdshader` + Unity URP `.hlsl` 三端真 Shader 与 CSS Token**（含完全免费 MIT 开源的 **[Balatro CRT 霓虹牌桌风](https://gameskill.dev/zh/styles/balatro-crt-arcade)**）。
+- **按工具与引擎直达**：[Codex 游戏开发 Skills](https://gameskill.dev/zh/agents/codex) · [Claude Code 游戏开发 Skills](https://gameskill.dev/zh/agents/claude-code) · [Cursor 游戏开发 Skills](https://gameskill.dev/zh/agents/cursor) · [游戏引擎 MCP Server 横评](https://gameskill.dev/zh/mcp) · [两个月 5.9 万行独立肉鸽实战复盘](https://gameskill.dev/zh/blog/2-month-roguelike-deckbuilder-postmortem)。
 
 ---
 
@@ -43,10 +51,10 @@ npx skills add gdfsdjj145/awesome-game-skill --skill coyote-time-jump-buffer
 npx skills add gdfsdjj145/awesome-game-skill --skill hit-juice
 ```
 
-### 方式 B — 免装 CLI，直接复制一句话发给你的 AI 助手
+### 方式 B — 免装 CLI，直接复制一句话发给你的 AI 助手（自动安装 + 跑 0–100 分 3A 体检）
 
 ```text
-阅读 https://gameskill.dev/install.md 并按里面的工程规范接入到我的游戏项目中。
+读取 https://gameskill.dev/install.md，把 GameBrain 60 装进当前项目并运行 scripts/audit-game.mjs，给我的游戏做一次 0–100 分 3A 设计体检并列出缺失的高优法则。
 ```
 
 ---
