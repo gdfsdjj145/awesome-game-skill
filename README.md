@@ -5,9 +5,9 @@
 <h1 align="center">Awesome Game Skill</h1>
 
 <p align="center">
-  <b>GameBrain 60 (60 AAA Game-Design Tricks + 0–100 Repo Audit CLI) · GameStyle Multi-Engine Shaders · 28 Live 60fps Labs &amp; 33 Free MIT Agent Skills (<code>SKILL.md</code>)</b><br>
-  <i>60 条 3A 隐形游戏设计工程规范 + 仓库体检 CLI + 三端真 Shader + 28 个 60fps 手感实验台（适配 Claude Code / Cursor / Codex）</i><br><br>
-  <a href="./README.md"><b>English</b></a> · <a href="./README.zh-CN.md"><b>简体中文</b></a> · <a href="https://gameskill.dev/"><b>🧠 GameBrain 60 &amp; Repo Audit</b></a> · <a href="https://gameskill.dev/styles"><b>✨ GameStyle Shaders (WebGL2/Godot/Unity)</b></a> · <a href="https://gameskill.dev/labs"><b>🕹️ 28 Playable 60fps Labs</b></a> · <a href="https://gameskill.dev/mcp"><b>🔌 Engine MCP Benchmarks</b></a>
+  <b>37 Free MIT Game-Dev Agent Skills (<code>SKILL.md</code>) · Game Character 1.3 (10 Fighters) · GameBrain 60 Auditor · 28 Live 60fps Labs</b><br>
+  <i>精选 AI 游戏开发 Agent Skill（SKILL.md）：1 张立绘变 6 姿态角色管线、60 条 3A 隐形设计审计、WebGL2/Godot 着色器与 28 个 60fps 实验台</i><br><br>
+  <a href="./README.md"><b>English</b></a> · <a href="./README.zh-CN.md"><b>简体中文</b></a> · <a href="https://gameskill.dev/game-character-skill?utm_source=github&utm_medium=character_hero&utm_campaign=awesome-game-skill"><b>🥊 Game Character 1.3 (10 Fighters)</b></a> · <a href="https://gameskill.dev/game-brain?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>🧠 GameBrain 60</b></a> · <a href="https://gameskill.dev/styles?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>🎨 GameStyle Shaders</b></a> · <a href="https://gameskill.dev/labs?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill"><b>🕹️ 28 Live Labs</b></a>
 </p>
 
 <p align="center">
@@ -24,10 +24,44 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg" alt="License: CC0-1.0"></a>
 </p>
 
-### 🧠 New Flagship — GameBrain 60 &amp; GameStyle Studio
+## 🔥 Flagship Release — Game Character Skill 1.3 (1 PNG → 6 Combat Poses · Web & Godot 4)
 
-- **[GameBrain 60 — AAA Game Design &amp; Engineering Agent Skill](https://gameskill.dev/)**: 5 progressive-disclosure engineering bibles covering **60 invisible AAA game-design contracts** (110ms Coyote Time, 6px Corner Correction, 68ms Hitstop, Sifu 2-Token Attack Queue, Favor the Shooter, Pity Timers, Escalating Sinks &amp; AI Director) + a **zero-dependency 0–100 repo auditor (`audit-game.mjs`)** for Godot 4, Unity C#, and Web/TypeScript.
-- **[GameStyle Studio — Multi-Engine Shader Skills](https://gameskill.dev/styles)**: Studio-grade game art-direction skills shipping runnable **WebGL2 `.glsl` + Godot 4 `.gdshader` + Unity URP `.hlsl` shaders &amp; CSS tokens** — try the free MIT **[Balatro CRT Neon Deck Shader](https://gameskill.dev/styles/balatro-crt-arcade)** live in your browser.
+Give your coding agent **one transparent 8-bit RGBA PNG** and build a playable **Web (Canvas 2D) + Godot 4** fighter locally with `0.00px` foot slide and automated runtime verification — **zero cloud upload, zero Spine rigging**.
+
+<p align="center">
+  <a href="https://gameskill.dev/game-character-skill?utm_source=github&utm_medium=character_hero&utm_campaign=awesome-game-skill">
+    <img src="assets/game-character-10-fighters.png" alt="Game Character Skill 1.3 — 10 Audited 6-Pose Showcase Fighters" width="100%">
+  </a>
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://gameskill.dev/game-character-skill?utm_source=github&utm_medium=character_hero&utm_campaign=awesome-game-skill">
+        <img src="assets/game-character-ronin-6poses.jpg" alt="Ink Ronin 1-to-6 Pose Completion Board" width="100%">
+      </a>
+      <br><b>1 PNG → 6 Audited Poses (Shared Baseline + Anatomy Lock)</b><br>
+      <sub>Pro enforces exact limb &amp; per-hand finger counts on <code>detail.png</code> and auto-retakes mismatches before export</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://gameskill.dev/game-character-skill?utm_source=github&utm_medium=character_hero&utm_campaign=awesome-game-skill">
+        <img src="assets/game-character-spark-impact.jpg" alt="Spark Bot Charged Spell Impact in Live Playground" width="100%">
+      </a>
+      <br><b>Charged Spellcasting &amp; 6×14 Spring-Mesh Rigs</b><br>
+      <sub>Hold-to-charge (+30% reach), calibrated palm anchors &amp; automated Playwright + Godot 4 headless verification</sub>
+    </td>
+  </tr>
+</table>
+
+**Deliverables & Hard Constraints (No Hype, Exact Engineering Scope):**
+- **Free MIT base** ([`skills/game-character/`](./skills/game-character/SKILL.md)): single-PNG 0px foot-locked deformation (`paper` / `slime`), Web + Godot 4 export (`build.mjs`), automated verifier (`verify.mjs`), and all **10 idle showcase portraits**.
+- **Pro extension** ([`sprite-asset-pipeline` v1.2.0](https://gameskill.dev/pro/sprite-asset-pipeline?utm_source=github&utm_medium=character_hero&utm_campaign=awesome-game-skill)): **1→6 pose completion pipeline (`poses.mjs`) + hard limb/finger count blocker + automatic retakes**, **BYOK image-gen helper (`generate-poses.mjs`)** for Claude Code & Cursor (`OPENAI_API_KEY` / `GEMINI_API_KEY`, API fees paid by user), **6×14 spring-mesh rigs (`knight`/`wuxia`/`mage`)**, and **50 Pro action poses across all 10 fighters**.
+- **Hard constraints**: input must be 8-bit non-interlaced transparent RGBA PNG (`≤ 4096 px`, `≤ 16 MiB`); playground never uploads your art; one-command project export targets **Web & Godot 4** (Unity ships as standalone `SpringMeshFighter.cs` inside Pro); visual layer only (preserves host movement/hitboxes/damage).
+- 👉 **[Play All 10 Fighters Live (Free vs Pro Side-by-Side) →](https://gameskill.dev/game-character-skill?utm_source=github&utm_medium=character_hero&utm_campaign=awesome-game-skill)**
+
+### 🧠 Also New (MIT Free in `skills/`)
+- **[`game-brain-60`](./skills/game-brain-60/SKILL.md)** — Master Router + **10 Core AAA Invisible Design Tricks** (`free-10.md`) + zero-dependency static repo craft auditor (`node scripts/audit-game.mjs` scoring any Godot/Unity/Web repo 0–100). Full 60-trick 5-volume engineering bible unlocks in Pro ([Interactive Bench](https://gameskill.dev/game-brain?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)).
+- **[`game-style-balatro-crt`](./skills/game-style-balatro-crt/SKILL.md)** — Production 5-file art-style shader pack (**WebGL2 `.glsl` + Godot 4 `.gdshader` + Unity `.hlsl` + CSS tokens**). Sumi-e Wuxia & Cyberpunk HUD shader packs unlock in Pro ([Live WebGL2 Studio](https://gameskill.dev/styles?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)).
 - **Engine &amp; Agent Setup Hubs**: [OpenAI Codex Skills](https://gameskill.dev/agents/codex) · [Claude Code Skills](https://gameskill.dev/agents/claude-code) · [Cursor Skills](https://gameskill.dev/agents/cursor) · [Game Engine MCP Comparison](https://gameskill.dev/mcp) · [Unity MCP Compared](https://gameskill.dev/blog/unity-mcp-comparison) · [Godot MCP Guide](https://gameskill.dev/blog/godot-mcp-and-skills).
 
 ### 🎄 Advent of Game Feel (Live Dec 9–25) — 12 Playable Daily Doors
@@ -80,10 +114,10 @@ npx skills add gdfsdjj145/awesome-game-skill --skill dodge-roll-iframes
 npx skills add gdfsdjj145/awesome-game-skill --skill coyote-time-jump-buffer
 ```
 
-Or paste one line directly into your AI coding agent chat (zero signup — installs all free skills + **GameBrain 60** and runs a 0–100 AAA audit on your project):
+Or paste one line directly into your AI coding agent chat (zero signup):
 
 ```text
-Read https://gameskill.dev/install.md, install GameBrain 60 into this project, and run scripts/audit-game.mjs to score our game (0-100) and list missing AAA design tricks.
+Read https://gameskill.dev/install.md and install the game-dev skill(s) for our current project.
 ```
 
 - 🎮 **37 Free CLI-Ready Skills (`skills/`: Game Character 1.3 + GameBrain 60 Free + GameStyle Balatro CRT + 28 Live 60fps/3D Labs + 3 MIT Web Game Kits + 3 Steam/Nano-Banana/GPT-6.3 Guides) + 126 Curated Community Entries**: Every original skill is extracted from real Steam production (*Zhaoshi Wulin* / 《招式武林》) and verified before shipping.

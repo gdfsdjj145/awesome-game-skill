@@ -4,7 +4,7 @@
 
 **告别 AI 写游戏“像砍空气、像 PPT、立绘一动就崩”——给 Claude Code、Codex、Cursor、Antigravity 装上真正的 2D 角色管线、3A 手感与多引擎工程规范。**
 
-[**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**🧠 GameBrain 60（60 条 3A 法则 + 仓库体检）**](https://gameskill.dev/zh/) · [**✨ GameStyle 三端真 Shader**](https://gameskill.dev/zh/styles) · [**🕹️ 免费试玩 28 个 60fps 实验台**](https://gameskill.dev/zh/labs) · [**🔌 游戏引擎 MCP 横评**](https://gameskill.dev/zh/mcp)
+[**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**🥊 角色动画 1.3（10 种画风试玩）**](https://gameskill.dev/zh/game-character-skill?utm_source=github&utm_medium=character_hero_zh&utm_campaign=awesome-game-skill) · [**🧠 GameBrain 60 审计**](https://gameskill.dev/zh/game-brain?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) · [**🎨 GameStyle 着色器**](https://gameskill.dev/zh/styles?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) · [**🕹️ 28 个 60fps 实验台**](https://gameskill.dev/zh/labs?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)
 
 [![免费 Skills](https://img.shields.io/badge/免费开源_Skills-37-10b981?style=flat-square)](#仓库内全部-37-个免费-skill-一览)
 [![角色训练场](https://img.shields.io/badge/Game_Character_1.3-10_画风实时试玩-b6f23b?style=flat-square)](https://gameskill.dev/zh/game-character-skill?utm_source=github&utm_medium=character_hero_zh&utm_campaign=awesome-game-skill)
@@ -17,10 +17,44 @@
 
 ---
 
-## 🧠 全新双旗舰：GameBrain 60 工程大脑 & GameStyle 三端真 Shader
+## 🔥 旗舰新王牌：Game Character Skill 1.3（1 张透明 PNG → 6 姿态 Web & Godot 4 战斗角色）
 
-- **[GameBrain 60 — 60 条 3A 隐形游戏设计工程级 Agent Skill](https://gameskill.dev/zh/)**：5 册按品类渐进加载的工程宝典（涵盖 110ms 土狼时间、6px 边角修正、顿帧震屏、攻击令牌队列、射击延迟回溯、保底曲线、经济回收与 AI 导演）+ **零依赖 0–100 分仓库体检脚本 `audit-game.mjs`**（支持 Godot 4 / Unity C# / Web TS）。
-- **[GameStyle Studio — 多引擎画风 Shader Skills](https://gameskill.dev/zh/styles)**：每套直接交付可运行的 **WebGL2 `.glsl` + Godot 4 `.gdshader` + Unity URP `.hlsl` 三端真 Shader 与 CSS Token**（含完全免费 MIT 开源的 **[Balatro CRT 霓虹牌桌风](https://gameskill.dev/zh/styles/balatro-crt-arcade)**）。
+不需要 Spine 绑骨，也不是云端 SaaS——纯本地运行。只给编程 Agent **一张 8-bit 透明 RGBA PNG 立绘 + 一句话**，自动输出零脚底滑步、带 Playwright + Godot 4 自动化验收报告的可玩角色工程。
+
+<p align="center">
+  <a href="https://gameskill.dev/zh/game-character-skill?utm_source=github&utm_medium=character_hero_zh&utm_campaign=awesome-game-skill">
+    <img src="assets/game-character-10-fighters.png" alt="Game Character Skill 1.3 — 10 种独立游戏画风实时试玩" width="100%">
+  </a>
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://gameskill.dev/zh/game-character-skill?utm_source=github&utm_medium=character_hero_zh&utm_campaign=awesome-game-skill">
+        <img src="assets/game-character-ronin-6poses.jpg" alt="水墨浪客 1 转 6 姿态审核板" width="100%">
+      </a>
+      <br><b>1 张原画 → 6 个对齐姿态（共基线 + 解剖计数硬门禁）</b><br>
+      <sub>Pro 逐帧放大查肢体与每只手的手指数，数量不符强制拦截导出并定点自动返工</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://gameskill.dev/zh/game-character-skill?utm_source=github&utm_medium=character_hero_zh&utm_campaign=awesome-game-skill">
+        <img src="assets/game-character-spark-impact.jpg" alt="双钳机甲 Spark 蓄力施法实机画面" width="100%">
+      </a>
+      <br><b>6×14 弹簧网格 + 长按蓄力施法（Web &amp; Godot 4）</b><br>
+      <sub>蓄满射程 +30%、手掌施法点校准，附带 Playwright + Godot 4 Headless 自动验收</sub>
+    </td>
+  </tr>
+</table>
+
+**交付物与硬约束（不画大饼，真实工程边界）：**
+- **Free MIT 底座**（[`skills/game-character/`](./skills/game-character/SKILL.md)）：单张 PNG 本地 0px 零滑步形变（`paper` / `slime`）、Web + Godot 4 一键导出与验真脚本，以及全部 **10 位展示角色的待机原画**。
+- **Pro 扩展**（[`sprite-asset-pipeline` v1.2.0](https://gameskill.dev/zh/pro/sprite-asset-pipeline?utm_source=github&utm_medium=character_hero_zh&utm_campaign=awesome-game-skill)）：独家提供 **1→6 姿态补全管线（`poses.mjs`）+ 肢体/手指数硬门禁自动返工**、面向 Claude Code / Cursor 的 **零依赖 BYOK 生图脚本（`generate-poses.mjs`，用户自备 `OPENAI_API_KEY` 或 `GEMINI_API_KEY`，模型费自付）**、**6×14 弹簧网格三预设（`knight` / `wuxia` / `mage` 蓄力施法）**，以及 **10 角色全套 50 张 Pro 动作图**。
+- **明确约束**：输入仅限 8-bit 非交错透明 RGBA PNG（≤ 4096 px、≤ 16 MiB）；网页端绝不上传原画；一键工程导出面向 **Web 与 Godot 4**（Unity 仅作为独立 `SpringMeshFighter.cs` 源码附带在 Pro 包内）；只做视觉表现层，不侵入宿主游戏逻辑。
+- 👉 **[在线零登录试玩全部 10 种画风（Free vs Pro 分屏对比）→](https://gameskill.dev/zh/game-character-skill?utm_source=github&utm_medium=character_hero_zh&utm_campaign=awesome-game-skill)**
+
+### 🧠 同期开源新旗舰（均在本仓库 `skills/` 目录）
+- **[`game-brain-60`](./skills/game-brain-60/SKILL.md)**：10 条核心 3A 隐形设计法则 + 零依赖静态工程审计 CLI（`node scripts/audit-game.mjs` 给 Godot/Unity/Web 工程打 0–100 分），完整 60 条五卷工程圣经在 Pro 解锁（[在线体验](https://gameskill.dev/zh/game-brain?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)）。
+- **[`game-style-balatro-crt`](./skills/game-style-balatro-crt/SKILL.md)**：小丑牌风格 CRT 着色器 5 件套（WebGL2 `.glsl` + Godot 4 `.gdshader` + Unity `.hlsl` + CSS Token），水墨武侠与赛博 HUD 着色器在 Pro 解锁（[WebGL2 实机台](https://gameskill.dev/zh/styles?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)）。
 - **按工具与引擎直达**：[Codex 游戏开发 Skills](https://gameskill.dev/zh/agents/codex) · [Claude Code 游戏开发 Skills](https://gameskill.dev/zh/agents/claude-code) · [Cursor 游戏开发 Skills](https://gameskill.dev/zh/agents/cursor) · [游戏引擎 MCP Server 横评](https://gameskill.dev/zh/mcp) · [两个月 5.9 万行独立肉鸽实战复盘](https://gameskill.dev/zh/blog/2-month-roguelike-deckbuilder-postmortem)。
 
 ---
@@ -54,10 +88,10 @@ npx skills add gdfsdjj145/awesome-game-skill --skill dodge-roll-iframes
 npx skills add gdfsdjj145/awesome-game-skill --skill coyote-time-jump-buffer
 ```
 
-### 方式 B — 免装 CLI，直接复制一句话发给你的 AI 助手（自动安装 + 跑 0–100 分 3A 体检）
+### 方式 B — 免装 CLI，直接复制一句话发给你的 AI 助手
 
 ```text
-读取 https://gameskill.dev/install.md，把 GameBrain 60 装进当前项目并运行 scripts/audit-game.mjs，给我的游戏做一次 0–100 分 3A 设计体检并列出缺失的高优法则。
+阅读 https://gameskill.dev/install.md 并按里面的工程规范接入到我的游戏项目中。
 ```
 
 ---
