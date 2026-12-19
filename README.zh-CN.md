@@ -2,15 +2,16 @@
 
 # 🎮 GameSkill — AI 游戏手感与多引擎工程 Agent Skills
 
-**告别 AI 写游戏“像砍空气、像 PPT”——给 Claude Code、Codex、Cursor、Antigravity 装上真正的 60fps / 3A 游戏手感。**
+**告别 AI 写游戏“像砍空气、像 PPT、立绘一动就崩”——给 Claude Code、Codex、Cursor、Antigravity 装上真正的 2D 角色管线、3A 手感与多引擎工程规范。**
 
 [**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**🧠 GameBrain 60（60 条 3A 法则 + 仓库体检）**](https://gameskill.dev/zh/) · [**✨ GameStyle 三端真 Shader**](https://gameskill.dev/zh/styles) · [**🕹️ 免费试玩 28 个 60fps 实验台**](https://gameskill.dev/zh/labs) · [**🔌 游戏引擎 MCP 横评**](https://gameskill.dev/zh/mcp)
 
-[![免费 Skills](https://img.shields.io/badge/免费开源_Skills-33-10b981?style=flat-square)](#仓库内全部-31-个免费-skill-一览)
+[![免费 Skills](https://img.shields.io/badge/免费开源_Skills-37-10b981?style=flat-square)](#仓库内全部-37-个免费-skill-一览)
+[![角色训练场](https://img.shields.io/badge/Game_Character_1.3-10_画风实时试玩-b6f23b?style=flat-square)](https://gameskill.dev/zh/game-character-skill?utm_source=github&utm_medium=character_hero_zh&utm_campaign=awesome-game-skill)
 [![60fps 在线实验台](https://img.shields.io/badge/60fps_&_3D_交互实验台-28-f59e0b?style=flat-square)](https://gameskill.dev/zh/labs?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)
 [![支持引擎](https://img.shields.io/badge/支持引擎-Godot_4_%7C_Unity_C%23_%7C_Web_TS-6366f1?style=flat-square)](https://gameskill.dev/zh/game-feel-skill?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)
 [![MIT 协议](https://img.shields.io/badge/开源协议-MIT-22c55e?style=flat-square)](./LICENSE)
-[![HOL Guard](https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3Dgdfsdjj145%252Fawesome-game-skill%26metric%3Drelease)](https://hol.org/registry/plugins/gdfsdjj145%2Fawesome-game-skill?utm_source=hol_marketplace&utm_medium=plugins_badge&utm_campaign=plugins&utm_content=gdfsdjj145%2Fawesome-game-skill)
+[![HOL Guard](https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3Dgdfsdjj145%252Fawesome-game-skill%26metric%3Drelease)](https://hol.org/registry/plugins/gdfsdjj145%2Fawesome-game-skill?utm_source=hol_marketplace&utm_medium=plugins_badge&utm_campaign=plugins&utm_content=gdfsdjj145%2Fawesome-game-skill&ref=plugin-author-16cf633d)
 
 </div>
 
@@ -41,14 +42,16 @@ AI 编程助手 3 分钟就能写出能跑的玩法逻辑，但 **95% 的 AI 原
 ### 方式 A — 使用 `skills` CLI 一键拉取（适配 Claude Code / Codex / Cursor / Windsurf / Antigravity）
 
 ```bash
-# 一键安装全部 33 个免费游戏手感与机制 Skill
+# 一键安装全部 37 个免费游戏开发与手感 Skill
 npx skills add gdfsdjj145/awesome-game-skill
 
-# 或按需安装单个核心手感 / MIT 网页游戏套件
+# 或按需安装旗舰 Skill
+npx skills add gdfsdjj145/awesome-game-skill --skill game-character
+npx skills add gdfsdjj145/awesome-game-skill --skill game-brain-60
+npx skills add gdfsdjj145/awesome-game-skill --skill game-style-balatro-crt
 npx skills add gdfsdjj145/awesome-game-skill --skill hit-feel
 npx skills add gdfsdjj145/awesome-game-skill --skill dodge-roll-iframes
 npx skills add gdfsdjj145/awesome-game-skill --skill coyote-time-jump-buffer
-npx skills add gdfsdjj145/awesome-game-skill --skill hit-juice
 ```
 
 ### 方式 B — 免装 CLI，直接复制一句话发给你的 AI 助手（自动安装 + 跑 0–100 分 3A 体检）
@@ -146,7 +149,15 @@ npx skills add gdfsdjj145/awesome-game-skill --skill hit-juice
 
 ---
 
-## 📦 仓库内全部 33 个免费 Skill 一览
+## 📦 仓库内全部 37 个免费 Skill 一览
+
+### 0. 三大旗舰 MIT Skill（角色管线 / 3A 工程审计 / GPU 着色器）
+
+| Skill ID | 旗舰名称与规范 | 免费 MIT 交付内容 | 在线试玩 |
+| --- | --- | --- | --- |
+| `game-character` | **[Game Character 1.3](./skills/game-character/SKILL.md)** *(MIT)* | 单张 8-bit 透明 PNG 0px 零滑步形变、Web + Godot 4 导出与验真脚本 + 10 画风待机图（Pro 解锁 1→6 姿态补全、肢体/手指数返工、BYOK 与弹簧网格）。 | [▶ 10 角色训练场](https://gameskill.dev/zh/game-character-skill?utm_source=github&utm_medium=character_hero_zh&utm_campaign=awesome-game-skill) |
+| `game-brain-60` | **[GameBrain 60（免费版）](./skills/game-brain-60/SKILL.md)** *(MIT)* | 6 大品类路由 + 10 条核心 3A 隐形设计法则 + 零依赖仓库审计 CLI `audit-game.mjs`（0–100 分）。 | [▶ 在线审计台](https://gameskill.dev/zh/game-brain?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `game-style-balatro-crt` | **[GameStyle · Balatro CRT](./skills/game-style-balatro-crt/SKILL.md)** *(MIT)* | WebGL2 `.glsl` + Godot 4 `.gdshader` + Unity `.hlsl` + CSS Token 完整 5 件套。 | [▶ WebGL2 试玩](https://gameskill.dev/zh/styles?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
 
 ### 1. 免费 MIT 网页游戏源码套件（自带零依赖 ES Module 源码与可运行 Demo）
 
