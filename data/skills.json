@@ -296,6 +296,126 @@
   ],
   "labs": [
     {
+      "slug": "explosion-los-raycast",
+      "episode": "EP47",
+      "title": "Explosion LoS Raycast Occlusion & Diffraction Lab",
+      "summary": "Why can a skinny streetlamp pole block a nuclear explosion in shooters and action RPGs? Play this 60fps 3D Voxel Plaza sandbox to X-ray center-to-center raycast occlusion, compare 5-point multi-ray body sampling and blast-wave diffraction wrap, and verify thick-wall cover integrity.",
+      "page": "https://gameskill.dev/labs/explosion-los-raycast",
+      "skill_md": "https://gameskill.dev/labs/explosion-los-raycast/skill.md",
+      "tier": "free",
+      "login": false
+    },
+    {
+      "slug": "companion-offscreen-teleport",
+      "episode": "EP46",
+      "title": "Off-Screen Companion Teleportation Lab",
+      "summary": "Discover the sneaky camera-frustum trick behind smooth AAA AI companions. Rotate the hero camera in this 60fps 3D Voxel Corridor sandbox to see dual-frustum blind-spot checks, validated rear nav-point selection, stuck-path deadlocks, and immersion-breaking pop-in bugs.",
+      "page": "https://gameskill.dev/labs/companion-offscreen-teleport",
+      "skill_md": "https://gameskill.dev/labs/companion-offscreen-teleport/skill.md",
+      "tier": "free",
+      "login": false
+    },
+    {
+      "slug": "fall-damage-cancel",
+      "episode": "EP45",
+      "title": "Fall Damage Cancel & Double-Jump Velocity Reset Lab",
+      "summary": "Why does double-jumping half a meter above concrete save you from a lethal skyscraper plunge? Experiment in this 60fps 3D Voxel Tower sandbox comparing Velocity-Reset fall cancels, Raw Inertia shatter physics, Stale Peak Height-Delta traps, and AAA Hybrid fall-height mitigation.",
+      "page": "https://gameskill.dev/labs/fall-damage-cancel",
+      "skill_md": "https://gameskill.dev/labs/fall-damage-cancel/skill.md",
+      "tier": "free",
+      "login": false
+    },
+    {
+      "slug": "aim-assist-magnetism",
+      "episode": "EP44",
+      "title": "Aim Assist & Bullet Magnetism 3D Range Lab",
+      "summary": "Why do console and mobile shooters feel effortless on thumbsticks instead of turning everyone into silhouette-outline artists? Test the 3D voxel shooting range live: X-ray the outer Friction Slowdown Zone, inner Bullet Magnetism dome, curved Bezier trajectories vs raw dashed miss rays, and run a 40-shot thumbstick jitter benchmark.",
+      "page": "https://gameskill.dev/labs/aim-assist-magnetism",
+      "skill_md": "https://gameskill.dev/labs/aim-assist-magnetism/skill.md",
+      "tier": "free",
+      "login": false
+    },
+    {
+      "slug": "dynamic-difficulty-director",
+      "episode": "EP43",
+      "title": "Dynamic Difficulty Adjustment (DDA Director) Lab",
+      "summary": "Explore how Resident Evil 4 and Left 4 Dead keep players in flow without feeling patronized. Play this 60fps 3D Voxel Boss Arena to contrast a stealthy DDA Director (±35–45% invisible envelope) against an unyielding Static Brick Wall and blatant Obvious Rubber-Banding.",
+      "page": "https://gameskill.dev/labs/dynamic-difficulty-director",
+      "skill_md": "https://gameskill.dev/labs/dynamic-difficulty-director/skill.md",
+      "tier": "free",
+      "login": false
+    },
+    {
+      "slug": "hidden-loading-corridor",
+      "episode": "EP42",
+      "title": "Hidden Loading Corridor & Async Streaming Lab",
+      "summary": "Why do God of War, Uncharted, and Star Wars Jedi force you through narrow rock cracks and slow elevators? Scrub the hero across this 60fps cutaway + live RAM/VRAM/Disk telemetry sandbox to see 3-stage async level streaming, Zone A eviction, and dynamic slow-HDD throttling in action.",
+      "page": "https://gameskill.dev/labs/hidden-loading-corridor",
+      "skill_md": "https://gameskill.dev/labs/hidden-loading-corridor/skill.md",
+      "tier": "free",
+      "login": false
+    },
+    {
+      "slug": "asymmetric-jump-gravity",
+      "episode": "EP41",
+      "title": "Asymmetric Jump Gravity Curve Lab",
+      "summary": "Adapted directly from our jumpsim.js physics demo: compare floaty Newtonian 1.0x moon gravity against 2.2x fall gravity, 0.4x early-release velocity cut, and Celeste-style apex hang with a live A/B ghost overlay.",
+      "page": "https://gameskill.dev/labs/asymmetric-jump-gravity",
+      "skill_md": "https://gameskill.dev/labs/asymmetric-jump-gravity/skill.md",
+      "tier": "free",
+      "login": false
+    },
+    {
+      "slug": "racing-rubber-banding",
+      "episode": "EP40",
+      "title": "Racing AI Rubber Banding & Telemetry Lab",
+      "summary": "Explore how arcade racers sustain wheel-to-wheel drama without feeling rigged. Compare Fair Capped Rubber Banding (+16% cap + final-sector fair lockout) against Uncapped Arcade Slingshots (+36%) and Snapped 0% Empty-Track boredom on a live 60fps circuit with 10Hz speed telemetry.",
+      "page": "https://gameskill.dev/labs/racing-rubber-banding",
+      "skill_md": "https://gameskill.dev/labs/racing-rubber-banding/skill.md",
+      "tier": "free",
+      "login": false
+    },
+    {
+      "slug": "hit-stop-freeze-frames",
+      "episode": "EP39",
+      "title": "Hit-Stop / Impact Freeze-Frames Filmstrip Lab",
+      "summary": "Dissect why action games freeze attacker and target animations for 3–8 frames (50–133ms) on contact while keeping sparks, camera shake, target micro-vibration, and input buffering alive. Scrub every single frame on an interactive perforated filmstrip debugger.",
+      "page": "https://gameskill.dev/labs/hit-stop-freeze-frames",
+      "skill_md": "https://gameskill.dev/labs/hit-stop-freeze-frames/skill.md",
+      "tier": "free",
+      "login": false
+    },
+    {
+      "slug": "lag-compensation-rewind",
+      "episode": "EP38",
+      "title": "Server-Side Lag Compensation & Hitbox Rewind Lab",
+      "summary": "Why do Counter-Strike, Valorant, and Apex Legends sometimes kill you a split second after you slide safely behind concrete cover? Experiment in this 60fps Dual-Client Split View + Server History Rewind Timeline sandbox with adjustable 0–250ms RTT ping and competitive Max Rewind Caps.",
+      "page": "https://gameskill.dev/labs/lag-compensation-rewind",
+      "skill_md": "https://gameskill.dev/labs/lag-compensation-rewind/skill.md",
+      "tier": "free",
+      "login": false
+    },
+    {
+      "slug": "combat-input-buffer",
+      "episode": "EP37",
+      "title": "Combat Input Buffer & Recovery Queue Lab",
+      "summary": "Why do Black Myth: Wukong, Elden Ring, and Street Fighter chain combos seamlessly when you press Attack before your previous swing finishes? Inspect the floating 3D Input Buffer Tray and live Startup/Active/Recovery timeline to compare 150ms latest-wins buffering vs 0ms naive input drops.",
+      "page": "https://gameskill.dev/labs/combat-input-buffer",
+      "skill_md": "https://gameskill.dev/labs/combat-input-buffer/skill.md",
+      "tier": "free",
+      "login": false
+    },
+    {
+      "slug": "invisible-wall-boundary",
+      "episode": "EP36",
+      "title": "Invisible Wall & Extruded Map-Boundary Collider Lab",
+      "summary": "Why do games put sky-high invisible walls above knee-high fences? Play this 60fps 3D Voxel Arena to jump-dash into a 0.52m fence, toggle X-Ray collider wireframes, shatter the boundary to fall into the unmodeled void, and compare extruded walls vs AAA soft-slope deflection.",
+      "page": "https://gameskill.dev/labs/invisible-wall-boundary",
+      "skill_md": "https://gameskill.dev/labs/invisible-wall-boundary/skill.md",
+      "tier": "free",
+      "login": false
+    },
+    {
       "slug": "dodge-roll-iframes",
       "episode": "EP35",
       "title": "Dodge Roll I-Frames & Hurtbox Toggle Lab",

@@ -4,11 +4,11 @@
 
 **告别 AI 写游戏“像砍空气、像 PPT、立绘一动就崩”——给 Claude Code、Codex、Cursor、Antigravity 装上真正的 2D 角色管线、3A 手感与多引擎工程规范。**
 
-[**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**🥊 角色动画 1.3（10 种画风试玩）**](https://gameskill.dev/zh/game-character-skill?utm_source=github&utm_medium=character_hero_zh&utm_campaign=awesome-game-skill) · [**🧠 GameBrain 60 审计**](https://gameskill.dev/zh/game-brain?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) · [**🎨 GameStyle 着色器**](https://gameskill.dev/zh/styles?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) · [**🕹️ 28 个 60fps 实验台**](https://gameskill.dev/zh/labs?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)
+[**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**🥊 角色动画 1.3（10 种画风试玩）**](https://gameskill.dev/zh/game-character-skill?utm_source=github&utm_medium=character_hero_zh&utm_campaign=awesome-game-skill) · [**🧠 GameBrain 60 审计**](https://gameskill.dev/zh/game-brain?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) · [**🎨 GameStyle 着色器**](https://gameskill.dev/zh/styles?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) · [**🕹️ 40 个 60fps/3D 实验台**](https://gameskill.dev/zh/labs?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)
 
-[![免费 Skills](https://img.shields.io/badge/免费开源_Skills-37-10b981?style=flat-square)](#仓库内全部-37-个免费-skill-一览)
+[![免费 Skills](https://img.shields.io/badge/免费开源_Skills-49-10b981?style=flat-square)](#仓库内全部-49-个免费-skill-一览)
 [![角色训练场](https://img.shields.io/badge/Game_Character_1.3-10_画风实时试玩-b6f23b?style=flat-square)](https://gameskill.dev/zh/game-character-skill?utm_source=github&utm_medium=character_hero_zh&utm_campaign=awesome-game-skill)
-[![60fps 在线实验台](https://img.shields.io/badge/60fps_&_3D_交互实验台-28-f59e0b?style=flat-square)](https://gameskill.dev/zh/labs?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)
+[![60fps 在线实验台](https://img.shields.io/badge/60fps_&_3D_交互实验台-40-f59e0b?style=flat-square)](https://gameskill.dev/zh/labs?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)
 [![支持引擎](https://img.shields.io/badge/支持引擎-Godot_4_%7C_Unity_C%23_%7C_Web_TS-6366f1?style=flat-square)](https://gameskill.dev/zh/game-feel-skill?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill)
 [![MIT 协议](https://img.shields.io/badge/开源协议-MIT-22c55e?style=flat-square)](./LICENSE)
 [![HOL Guard](https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3Dgdfsdjj145%252Fawesome-game-skill%26metric%3Drelease)](https://hol.org/registry/plugins/gdfsdjj145%2Fawesome-game-skill?utm_source=hol_marketplace&utm_medium=plugins_badge&utm_campaign=plugins&utm_content=gdfsdjj145%2Fawesome-game-skill&ref=plugin-author-16cf633d)
@@ -76,17 +76,20 @@ AI 编程助手 3 分钟就能写出能跑的玩法逻辑，但 **95% 的 AI 原
 ### 方式 A — 使用 `skills` CLI 一键拉取（适配 Claude Code / Codex / Cursor / Windsurf / Antigravity）
 
 ```bash
-# 一键安装全部 37 个免费游戏开发与手感 Skill
+# 一键安装全部 49 个免费游戏开发与手感 Skill
 npx skills add gdfsdjj145/awesome-game-skill
 
-# 或按需安装旗舰 Skill
+# 或按需安装旗舰与最新爆款 Skill
 npx skills add gdfsdjj145/awesome-game-skill --skill game-character
 npx skills add gdfsdjj145/awesome-game-skill --skill game-brain-60
 npx skills add gdfsdjj145/awesome-game-skill --skill game-style-balatro-crt
-npx skills add gdfsdjj145/awesome-game-skill --skill hit-feel
+npx skills add gdfsdjj145/awesome-game-skill --skill aim-assist-magnetism
+npx skills add gdfsdjj145/awesome-game-skill --skill hit-stop-freeze-frames
+npx skills add gdfsdjj145/awesome-game-skill --skill asymmetric-jump-gravity
 npx skills add gdfsdjj145/awesome-game-skill --skill dodge-roll-iframes
-npx skills add gdfsdjj145/awesome-game-skill --skill coyote-time-jump-buffer
 ```
+
+> ⭐ **如果这 49 个开源 MIT Skill 帮你省下了调教 AI 写游戏的时间，顺手点个 Star 支持一下！** 仓库已持续更新至 **40 个 60fps/3D 交互实验台（EP06–EP47）**。
 
 ### 方式 B — 免装 CLI，直接复制一句话发给你的 AI 助手
 
@@ -183,7 +186,7 @@ npx skills add gdfsdjj145/awesome-game-skill --skill coyote-time-jump-buffer
 
 ---
 
-## 📦 仓库内全部 37 个免费 Skill 一览
+## 📦 仓库内全部 49 个免费 Skill 一览
 
 ### 0. 三大旗舰 MIT Skill（角色管线 / 3A 工程审计 / GPU 着色器）
 
@@ -201,10 +204,15 @@ npx skills add gdfsdjj145/awesome-game-skill --skill coyote-time-jump-buffer
 | `screen-transition-kit` | **[转场 Screen Transition Kit](./skills/screen-transition-kit/SKILL.zh-CN.md)** *(MIT 完整模块)* | 网页游戏场景转场：淡入淡出、圆形收缩、菱形、像素块、百叶窗、斜切、幕布，支持 await。 | [▶ 在线 Demo](https://gameskill.dev/zh/pro/screen-transition-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
 | `game-ui-kit` | **[游戏 UI Game UI Kit](./skills/game-ui-kit/SKILL.zh-CN.md)** *(MIT 完整模块)* | 常用游戏 UI：带残血延迟的血条、技能冷却按钮、打字机对话框、通知、连击、魔法阵和烟花，三套主题。 | [▶ 在线 Demo](https://gameskill.dev/zh/pro/game-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
 
-### 2. 打击感、3D 动作与视觉反馈（8 个 Skill）
+### 2. 打击感、3D 动作与视觉反馈（13 个 Skill）
 
 | Skill ID | 期数与 SKILL.md | 核心工程规范 | 60fps / 3D 实验台 |
 | --- | --- | --- | --- |
+| `fall-damage-cancel` | **EP45** 🆕 · [高塔落地前二段跳为啥不掉血？下落速度清零实验台](./skills/fall-damage-cancel/SKILL.md) | 12m 高塔离地 0.7m 按 Space 蹬出二段跳瞬间覆盖 `vy = +jumpVy` 实现 0 摔伤，一键对比真实惯性散架 18 块体素与未清零高度差陷阱。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/fall-damage-cancel?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `aim-assist-magnetism` | **EP44** 🆕 · [手机手柄开枪准星偏了也能中？辅助瞄准与子弹磁吸实验台](./skills/aim-assist-magnetism/SKILL.md) | 3D 靶场实测外层 36% 准星减速摩擦圈 + 内层子弹空中磁吸拐弯锥，关掉辅助立刻在石墙打出 12 孔「人体描边」。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/aim-assist-magnetism?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `asymmetric-jump-gravity` | **EP41** 🆕 · [AI 做的跳台为啥像在月球上？非对称跳跃重力曲线实验台](./skills/asymmetric-jump-gravity/SKILL.md) | 同一 8 帧轻点：AI 1.0× 月球重力滞空 1.30s 飘进尖刺，改两行（下落 ×2.2 + 松键 ×0.4）滞空砍半稳踩窄柱。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/asymmetric-jump-gravity?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `hit-stop-freeze-frames` | **EP39** 🆕 · [砍中怪画面为啥卡半拍？顿帧与胶片逐格实验台](./skills/hit-stop-freeze-frames/SKILL.md) | 可点击打孔胶片逐格调试条：定格透视 3–8 帧局部冻结 + 高频微颤 + 纯白闪 + 预输入不卡死，对比 0 帧砍空气空挥。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/hit-stop-freeze-frames?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `combat-input-buffer` | **EP37** 🆕 · [没打完就按下一招为啥也能接上？输入缓冲排队槽实验台](./skills/combat-input-buffer/SKILL.md) | 3D 练功场 + 出招帧轴实测 150ms 输入缓冲排队槽在收招第 1 帧自动衔接连招，对比 0ms 提前按早吃键断连。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/combat-input-buffer?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
 | `dodge-roll-iframes` | **EP35** · [翻滚钻进刀口为啥不掉血？无敌帧与受击盒实验台](./skills/dodge-roll-iframes/SKILL.md) | 巨剑迎面劈来一头翻滚钻进刀口，大剑横穿肚子居然 0 掉血？亲手按 Space 翻滚 + 开 0.25x 慢放透视「起滚 300ms 关掉全身受击盒」，再对比快慢刀抓后摇与 0ms 无敌帧一刀秒！ | [▶ 在线试玩](https://gameskill.dev/zh/labs/dodge-roll-iframes?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
 | `coyote-time-jump-buffer` | **EP32** · [脚都踩出悬崖了为啥还能蹬空气起跳？土狼时间实验台](./skills/coyote-time-jump-buffer/SKILL.md) | 跑出悬崖外 +65ms 才按跳：AI 原始 isGrounded 直接吞键坠崖，蔚蓝同款 110ms 土狼时间 + 120ms 跳跃预输入让你「蹬空气起跳」稳登对岸！一键 0.35x 慢放透视隐形空气桥。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/coyote-time-jump-buffer?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
 | `clutch-hp-illusion` | **EP23** · [为什么游戏里总能丝血反杀？3 大策划暗箱实验台](./skills/clutch-hp-illusion/SKILL.md) | 你以为自己操作封神，其实全是策划后台演给你看的！亲手开关对比「25%真血画成10%红丝 + 1 HP 锁血不秒杀 + 120 BPM 红框心跳反杀」。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/clutch-hp-illusion?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
@@ -214,10 +222,15 @@ npx skills add gdfsdjj145/awesome-game-skill --skill coyote-time-jump-buffer
 | `card-hand-lab` | **EP12** · [4 层无按钮手牌拖拽防抖实验台](./skills/card-hand-lab/SKILL.md) | 删掉挡视野的黑框弹窗和确认按钮：锁死邻牌 0 位移、独立窄热区、上拖过线松手即发。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/card-hand-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
 | `video-to-sprite-animation` | **EP06** · [AI 视频转游戏透明序列动画（猛虎拳）](./skills/video-to-sprite-animation/SKILL.md) | 把 4.5 秒黑底 AI 视频抠成无黑边、不漂移、带火焰柔光与顿帧的 1.88 秒游戏大招。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/video-to-sprite-animation?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
 
-### 3. 肉鸽系统、3D 性能优化与首领 AI（14 个 Skill）
+### 3. 肉鸽系统、3D 性能优化与首领 AI（19 个 Skill）
 
 | Skill ID | 期数与 SKILL.md | 核心工程规范 | 60fps / 3D 实验台 |
 | --- | --- | --- | --- |
+| `explosion-los-raycast` | **EP47** 🆕 · [贴脸大爆炸躲细柱后为啥不掉血？爆炸单射线遮挡实验台](./skills/explosion-los-raycast/SKILL.md) | 一键复现 0.34m 细路灯杆挡核爆 0 伤害 Bug，升级 5 点躯干多射线采样 + 冲击波绕柱合击，同时保留 1.45m 厚墙真掩体。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/explosion-los-raycast?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `companion-offscreen-teleport` | **EP46** 🆕 · [卡在老远的跟班一转头咋到身后？盲区静默瞬移实验台](./skills/companion-offscreen-teleport/SKILL.md) | 亲手转镜头验证双视锥盲区门禁（视野内严禁穿帮）+ 身后有效导航点校验，一键复现卡石死循环与当面闪现穿帮。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/companion-offscreen-teleport?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `hidden-loading-corridor` | **EP42** 🆕 · [为啥游戏总让你挤墙缝坐电梯？后台流式读盘实验台](./skills/hidden-loading-corridor/SKILL.md) | 上下双层剖面联动 8 格硬盘→内存仓库：验证中途卸载旧区达成 0ms 黑屏 + ≤85% 内存，对比直通门 0 FPS 卡顿与 OOM。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/hidden-loading-corridor?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `lag-compensation-rewind` | **EP38** 🆕 · [明明躲到墙后为啥还被一枪带走？延迟补偿倒带实验台](./skills/lag-compensation-rewind/SKILL.md) | 双端分屏 + 服务器历史快照时间轴：自由调 0–250ms Ping 与倒带封顶，对比关掉延迟补偿后高延迟玩家枪枪打空气。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/lag-compensation-rewind?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `invisible-wall-boundary` | **EP36** 🆕 · [能手撕巨龙为啥被半米小栅栏拦死？隐形空气墙实验台](./skills/invisible-wall-boundary/SKILL.md) | 一键开启 X-Ray 透视 0.52m 矮栏上方的 4.5m 通天空气墙，拆墙体验坠入未建图黑洞虚空，并对比 0 硬撞 3A 柔推边界。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/invisible-wall-boundary?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
 | `leash-aggro-reset` | **EP34** · [怪剩一丝血退两步为啥满血回家？仇恨拉脱红圈实验台](./skills/leash-aggro-reset/SKILL.md) | 大怪磨到 6% 一丝血，退两步拉扯突然血条一绿秒回 100% 失忆回家？亲手拖拽角色透视营地脚下的「隐形警戒红圈」，再一键敲碎红圈看大怪带着全营小弟冲进新手村团灭萌新！ | [▶ 在线试玩](https://gameskill.dev/zh/labs/leash-aggro-reset?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
 | `frustum-culling` | **EP33** · [超大开放世界手机为啥带得动？视锥剔除 3D 沙盘实验台](./skills/frustum-culling/SKILL.md) | 整座立体小镇满街建筑，手机为啥能丝滑 60 帧？因为你看不见的背后全被代码删空了！亲手拖动镜头转头看「眼前秒长、身后蒸发」，再关掉剔除体验全城同画暴跌成 3 帧 PPT！ | [▶ 在线试玩](https://gameskill.dev/zh/labs/frustum-culling?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
 | `stealth-grass-vision` | **EP31** · [蹲进矮草丛怪贴脸为啥看不见？隐身触发框实验台](./skills/stealth-grass-vision/SKILL.md) | 亲手拖动背着大剑、露着脑袋的角色跨过矮草底下的「隐身触发框」：脚尖踩进 2px 视野自动绕框，迈出半步开关一断秒被发现！一键切换王者/逃跑吧少年方形草、刺客信条与 3A 渐变警戒。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/stealth-grass-vision?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
@@ -233,10 +246,12 @@ npx skills add gdfsdjj145/awesome-game-skill --skill coyote-time-jump-buffer
 | `map-route-lab` | **EP11** · [肉鸽地图 · 4 层真选择拓扑实验台](./skills/map-route-lab/SKILL.md) | 治好 AI 写出的独木桥假选择地图：0% 首层合并、7 车道防交叉、≥55% 双出口、精英必给绕行路。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/map-route-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
 | `enemy-ai-lab` | **EP14** · [4 层怪物 AI 博弈与破盾失衡实验台](./skills/enemy-ai-lab/SKILL.md) | 消灭连打 8 回合的假休整木桩：真实 0 伤空档、准确意图预告、现场出拳打碎护盾中断 14 伤重拳。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/enemy-ai-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
 
-### 4. 受控随机、构筑经济与局外成长（6 个 Skill）
+### 4. 受控随机、构筑经济与局外成长（8 个 Skill）
 
 | Skill ID | 期数与 SKILL.md | 核心工程规范 | 60fps / 3D 实验台 |
 | --- | --- | --- | --- |
+| `dynamic-difficulty-director` | **EP43** 🆕 · [卡关连跪突然过关？幕后动态难度导演实验台](./skills/dynamic-difficulty-director/SKILL.md) | 透视 3D 幕后动态难度操控塔：一键模拟 3 连跪（慢放前摇 + 降伤 + 天降血包）与 3 连胜暗中上强度，对比静态铁壁与一眼假放水。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/dynamic-difficulty-director?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `racing-rubber-banding` | **EP40** 🆕 · [赛车甩开老远为啥后车总贴脸追？橡皮筋机制实验台](./skills/racing-rubber-banding/SKILL.md) | 60fps 环形赛道 + 10Hz 速度遥测：喷氮气看后车暗中提速与好道具倾斜，撞墙看头车偷偷减速，对比公平封顶+终段锁 vs 剪断跑空图。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/racing-rubber-banding?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
 | `deterministic-crit` | **EP26** · [50%暴击连黑五刀？3 条硬公式把看脸改成攒满必暴](./skills/deterministic-crit/SKILL.md) | 实算 50 刀连黑 5 次概率高达 55.2%！亲手试玩《招式武林》藏锋剑：0 行动并鞘蓄锋一回合攒满 3 阶，双通道锁死 100% 会心打出 17×1.5=25 稳暴收尾。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/deterministic-crit?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
 | `meta-unlock-engine` | **EP21** · [三层局外解锁引擎实验台（渐进解锁）](./skills/meta-unlock-engine/SKILL.md) | 做肉鸽千万别开局全解锁！亲手实测 40+30 切池零膨胀、双轨启封防卡死，以及下 2 局 ×3.5 初遇加权。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/meta-unlock-engine?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
 | `escalating-sink` | **EP19** · [商店删牌 · 递增减法出口实验台](./skills/escalating-sink/SKILL.md) | 为什么好游戏的商店里，扔牌不仅收费还越删越贵？亲手对比不给删/免费删/递增删（15→20→25）三极端。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/escalating-sink?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
@@ -245,18 +260,19 @@ npx skills add gdfsdjj145/awesome-game-skill --skill coyote-time-jump-buffer
 | `relic-design` | **EP07** · [正向遗物设计与防死循环排队实验台](./skills/relic-design/SKILL.md) | 治好 AI 给遗物乱塞负面惩罚的套路病：70 件纯正向加强宝物 + 严格 1→2→3 触发顺序零死循环。 | [▶ 在线试玩](https://gameskill.dev/zh/labs/relic-design?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
 
 
-### 5. 旗舰实战专题契约（2 个独家 Skill）
+### 5. 旗舰实战专题契约（3 个独家 Skill）
 
 | Skill ID | 规范文档 | 核心内容 | 线上入口 |
 | --- | --- | --- | --- |
 | `nano-banana-3-sprite-sheet` | **[Nano Banana 3 透明序列帧转 2D 引擎动画](./skills/nano-banana-3-sprite-sheet/SKILL.md)** | 解决 AI 透明序列帧 4 大引擎翻车：脚底锚点锁死防飘脚、预乘缩图去黑边、非均匀顿帧节奏与图集自检 | [▶ 专题页](https://gameskill.dev/skills/nano-banana-3-sprite-sheet?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
 | `roguelike-deck-trap-audit` | **[5.9 万行真 Steam 肉鸽卡牌架构复盘契约](./skills/roguelike-deck-trap-audit/SKILL.md)** | 消除 LLM 必踩的 3 大深坑：40 牌 34 陷阱构筑稀释、120Hz 弹簧手牌防打架与 4 总线动态闪避音频 | [▶ 旗舰页](https://gameskill.dev/zh/game-feel-skill?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) |
+| `gpt-6-3-astra-game-feel` | **[GPT-6.3 Astra 60fps 游戏手感与持续迭代护栏](./skills/gpt-6-3-astra-game-feel/SKILL.md)** | 适配 Three.js / WebGPU / Blender-Python 的 60fps 帧预算、相机手感与多轮迭代不崩坏工程约束 | [▶ 姐妹仓库](https://github.com/gdfsdjj145/awesome-gpt-6.3-astra-games) |
 
 ---
 
 ## 🚀 需要 Godot 4 + Unity C#/HLSL + 89 条商用 WAV 完整多引擎生产包？
 
-本仓库全部 **33 个 Skill** 与线上 **28 个交互实验台** 永久免费（MIT 协议，免登录）。
+本仓库全部 **49 个 Skill** 与线上 **40 个交互实验台** 永久免费（MIT 协议，免登录）。
 
 当你准备正式立项冲 Steam、移动端或小游戏商业化，不想从零手搓着色器、母带音效循环与千局数值压测工具时，[**GameSkill Pro**](https://gameskill.dev/zh/game-feel-skill?utm_source=github&utm_medium=readme&utm_campaign=awesome-game-skill) 一次解锁：
 - **12 套已交付商业级多引擎源码包**（1:1 配齐 **Godot 4.3+ GDScript**、**Unity C# / URP** 与 **Web TypeScript** 可运行工程）；
