@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "49 MIT game-character, game-brain auditor, GPU shader, game-feel, and roguelike Agent Skills with 40 live interactive playgrounds (gameskill.dev).",
-    "version": "1.4.0"
+    "version": "1.4.1"
   },
   "plugins": [
     {
       "name": "awesome-game-skill",
       "source": "./",
       "description": "49 MIT game-dev Agent Skills: Game Character 1.3 (1 PNG -> Web & Godot 4 fighter), GameBrain 60 static craft auditor CLI, GameStyle Balatro CRT shaders, 40 live 60fps & 3D labs, and 3 MIT web game kits.",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "category": "development",
       "keywords": [
         "gamedev",

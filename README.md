@@ -104,8 +104,11 @@ Raw LLM code writes `if (isGrounded) jump()`, lets 10 enemies attack on the same
 ### 🚀 Install All 49 Free MIT Game-Dev Skills in 1 Command
 
 ```bash
-# Universal (Claude Code / Cursor / Codex / Windsurf / Gemini CLI / Antigravity)
+# Universal (GitHub Copilot / OpenAI Codex CLI / Claude Code / Cursor / Windsurf / Gemini CLI)
 npx skills add gdfsdjj145/awesome-game-skill
+
+# OpenAI Codex CLI (global ~/.codex/skills/ or project .agents/skills/)
+npx skills add gdfsdjj145/awesome-game-skill -a codex
 
 # Or pick flagship & latest viral skills individually
 npx skills add gdfsdjj145/awesome-game-skill --skill game-character
